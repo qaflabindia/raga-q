@@ -1,0 +1,31 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: raga
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-raga}
+      POSTGRES_DB: ragaq
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./api/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U raga -d ragaq"]
+      interval: 5s
+      retries: 10
+
+  api:
+    build: ./api
+    env_file: [{ path: .env, required: false }]
+    environment:
+      DATABASE_URL: postgresql+psycopg://raga:${POSTGRES_PASSWORD:-raga}@db:5432/ragaq
+    depends_on:
+      db: { condition: service_healthy }
+    ports: ["8000:8000"]
+
+  web:
+    build: ./web
+    depends_on: [api]
+    ports: ["8080:80"]
+
+volumes:
+  pgdata:

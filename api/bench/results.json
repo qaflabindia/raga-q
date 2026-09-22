@@ -1,0 +1,770 @@
+{
+  "protocol": {
+    "clips_per_raga": 6,
+    "cv": "stratified 3-fold x 3 repeats",
+    "qubits": 6,
+    "layers": 1,
+    "bandwidth": 0.3
+  },
+  "conditions": {
+    "A": {
+      "label": "12 ragas \u00b7 60 s \u00b7 sruti given \u00b7 clean",
+      "n_clips": 72,
+      "n_ragas": 12,
+      "feature_extraction_s": 23.5,
+      "results": [
+        {
+          "model": "Logistic regression",
+          "family": "Classical ML",
+          "acc_mean": 1.0,
+          "acc_std": 0.0,
+          "f1_mean": 1.0,
+          "f1_std": 0.0,
+          "fit_ms_mean": 3.68
+        },
+        {
+          "model": "k-nearest neighbours (k=3)",
+          "family": "Classical ML",
+          "acc_mean": 1.0,
+          "acc_std": 0.0,
+          "f1_mean": 1.0,
+          "f1_std": 0.0,
+          "fit_ms_mean": 0.42
+        },
+        {
+          "model": "Linear SVM",
+          "family": "Classical ML",
+          "acc_mean": 1.0,
+          "acc_std": 0.0,
+          "f1_mean": 1.0,
+          "f1_std": 0.0,
+          "fit_ms_mean": 1.01
+        },
+        {
+          "model": "RBF SVM",
+          "family": "Classical ML",
+          "acc_mean": 1.0,
+          "acc_std": 0.0,
+          "f1_mean": 1.0,
+          "f1_std": 0.0,
+          "fit_ms_mean": 0.98
+        },
+        {
+          "model": "Random forest",
+          "family": "Classical ML",
+          "acc_mean": 0.9861,
+          "acc_std": 0.0196,
+          "f1_mean": 0.9852,
+          "f1_std": 0.021,
+          "fit_ms_mean": 225.13
+        },
+        {
+          "model": "Quantum kernel SVM (exact)",
+          "family": "Quantum ML",
+          "acc_mean": 1.0,
+          "acc_std": 0.0,
+          "f1_mean": 1.0,
+          "f1_std": 0.0,
+          "fit_ms_mean": 1.33,
+          "kernel_circuits": 2556,
+          "kernel_sim_s": 1.72,
+          "shots": 0
+        },
+        {
+          "model": "Quantum kernel SVM (1,024 shots)",
+          "family": "Quantum ML",
+          "acc_mean": 1.0,
+          "acc_std": 0.0,
+          "f1_mean": 1.0,
+          "f1_std": 0.0,
+          "fit_ms_mean": 1.2,
+          "kernel_circuits": 2556,
+          "kernel_sim_s": 1.41,
+          "shots": 1024
+        },
+        {
+          "model": "Quantum kernel SVM (256 shots)",
+          "family": "Quantum ML",
+          "acc_mean": 1.0,
+          "acc_std": 0.0,
+          "f1_mean": 1.0,
+          "f1_std": 0.0,
+          "fit_ms_mean": 1.25,
+          "kernel_circuits": 2556,
+          "kernel_sim_s": 1.44,
+          "shots": 256
+        }
+      ],
+      "quantum_confusion_1024": {
+        "labels": [
+          "Abhogi",
+          "Hamsadhwani",
+          "Hanumatodi",
+          "Harikambhoji",
+          "Hindolam",
+          "Kalyani",
+          "Kharaharapriya",
+          "Madhyamavati",
+          "Mayamalavagowla",
+          "Mohanam",
+          "Shankarabharanam",
+          "Shanmukhapriya"
+        ],
+        "matrix": [
+          [
+            18,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            18,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            18,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            18,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            18,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            18,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            18,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            18,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            18,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            18
+          ]
+        ]
+      }
+    },
+    "B": {
+      "label": "12 ragas \u00b7 15 s \u00b7 auto sruti \u00b7 5 dB noise",
+      "n_clips": 72,
+      "n_ragas": 12,
+      "feature_extraction_s": 6.0,
+      "results": [
+        {
+          "model": "Logistic regression",
+          "family": "Classical ML",
+          "acc_mean": 0.6343,
+          "acc_std": 0.0614,
+          "f1_mean": 0.6168,
+          "f1_std": 0.0562,
+          "fit_ms_mean": 4.27
+        },
+        {
+          "model": "k-nearest neighbours (k=3)",
+          "family": "Classical ML",
+          "acc_mean": 0.6111,
+          "acc_std": 0.0786,
+          "f1_mean": 0.578,
+          "f1_std": 0.0772,
+          "fit_ms_mean": 0.44
+        },
+        {
+          "model": "Linear SVM",
+          "family": "Classical ML",
+          "acc_mean": 0.6204,
+          "acc_std": 0.0604,
+          "f1_mean": 0.5897,
+          "f1_std": 0.0602,
+          "fit_ms_mean": 1.13
+        },
+        {
+          "model": "RBF SVM",
+          "family": "Classical ML",
+          "acc_mean": 0.662,
+          "acc_std": 0.0635,
+          "f1_mean": 0.6343,
+          "f1_std": 0.0612,
+          "fit_ms_mean": 1.08
+        },
+        {
+          "model": "Random forest",
+          "family": "Classical ML",
+          "acc_mean": 0.6713,
+          "acc_std": 0.0635,
+          "f1_mean": 0.6449,
+          "f1_std": 0.0811,
+          "fit_ms_mean": 214.22
+        },
+        {
+          "model": "Quantum kernel SVM (exact)",
+          "family": "Quantum ML",
+          "acc_mean": 0.588,
+          "acc_std": 0.0604,
+          "f1_mean": 0.5421,
+          "f1_std": 0.0586,
+          "fit_ms_mean": 1.38,
+          "kernel_circuits": 2556,
+          "kernel_sim_s": 1.57,
+          "shots": 0
+        },
+        {
+          "model": "Quantum kernel SVM (1,024 shots)",
+          "family": "Quantum ML",
+          "acc_mean": 0.6065,
+          "acc_std": 0.0524,
+          "f1_mean": 0.5711,
+          "f1_std": 0.042,
+          "fit_ms_mean": 1.37,
+          "kernel_circuits": 2556,
+          "kernel_sim_s": 1.73,
+          "shots": 1024
+        },
+        {
+          "model": "Quantum kernel SVM (256 shots)",
+          "family": "Quantum ML",
+          "acc_mean": 0.5972,
+          "acc_std": 0.034,
+          "f1_mean": 0.5659,
+          "f1_std": 0.0307,
+          "fit_ms_mean": 1.25,
+          "kernel_circuits": 2556,
+          "kernel_sim_s": 1.59,
+          "shots": 256
+        }
+      ],
+      "quantum_confusion_1024": {
+        "labels": [
+          "Abhogi",
+          "Hamsadhwani",
+          "Hanumatodi",
+          "Harikambhoji",
+          "Hindolam",
+          "Kalyani",
+          "Kharaharapriya",
+          "Madhyamavati",
+          "Mayamalavagowla",
+          "Mohanam",
+          "Shankarabharanam",
+          "Shanmukhapriya"
+        ],
+        "matrix": [
+          [
+            9,
+            0,
+            0,
+            0,
+            4,
+            1,
+            3,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            18,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            15,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            6,
+            0,
+            1,
+            3,
+            2,
+            0,
+            0,
+            5,
+            0
+          ],
+          [
+            4,
+            0,
+            6,
+            0,
+            1,
+            0,
+            4,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            10,
+            0,
+            1,
+            0,
+            0,
+            4,
+            0
+          ],
+          [
+            2,
+            0,
+            1,
+            3,
+            2,
+            0,
+            8,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            15,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            15,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            18,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            4,
+            0,
+            8,
+            2,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            1,
+            15
+          ]
+        ]
+      }
+    },
+    "C": {
+      "label": "6 close ragas \u00b7 15 s \u00b7 auto sruti \u00b7 5 dB noise",
+      "n_clips": 36,
+      "n_ragas": 6,
+      "feature_extraction_s": 2.9,
+      "results": [
+        {
+          "model": "Logistic regression",
+          "family": "Classical ML",
+          "acc_mean": 0.537,
+          "acc_std": 0.1249,
+          "f1_mean": 0.5148,
+          "f1_std": 0.132,
+          "fit_ms_mean": 4.09
+        },
+        {
+          "model": "k-nearest neighbours (k=3)",
+          "family": "Classical ML",
+          "acc_mean": 0.4444,
+          "acc_std": 0.0962,
+          "f1_mean": 0.43,
+          "f1_std": 0.105,
+          "fit_ms_mean": 0.42
+        },
+        {
+          "model": "Linear SVM",
+          "family": "Classical ML",
+          "acc_mean": 0.5648,
+          "acc_std": 0.0944,
+          "f1_mean": 0.5358,
+          "f1_std": 0.0892,
+          "fit_ms_mean": 0.78
+        },
+        {
+          "model": "RBF SVM",
+          "family": "Classical ML",
+          "acc_mean": 0.537,
+          "acc_std": 0.0797,
+          "f1_mean": 0.5006,
+          "f1_std": 0.0851,
+          "fit_ms_mean": 0.79
+        },
+        {
+          "model": "Random forest",
+          "family": "Classical ML",
+          "acc_mean": 0.5926,
+          "acc_std": 0.0614,
+          "f1_mean": 0.558,
+          "f1_std": 0.0792,
+          "fit_ms_mean": 198.76
+        },
+        {
+          "model": "Quantum kernel SVM (exact)",
+          "family": "Quantum ML",
+          "acc_mean": 0.5463,
+          "acc_std": 0.1048,
+          "f1_mean": 0.5137,
+          "f1_std": 0.1096,
+          "fit_ms_mean": 0.9,
+          "kernel_circuits": 630,
+          "kernel_sim_s": 0.42,
+          "shots": 0
+        },
+        {
+          "model": "Quantum kernel SVM (1,024 shots)",
+          "family": "Quantum ML",
+          "acc_mean": 0.5185,
+          "acc_std": 0.129,
+          "f1_mean": 0.4957,
+          "f1_std": 0.1166,
+          "fit_ms_mean": 0.95,
+          "kernel_circuits": 630,
+          "kernel_sim_s": 0.42,
+          "shots": 1024
+        },
+        {
+          "model": "Quantum kernel SVM (256 shots)",
+          "family": "Quantum ML",
+          "acc_mean": 0.5,
+          "acc_std": 0.0878,
+          "f1_mean": 0.4661,
+          "f1_std": 0.0909,
+          "fit_ms_mean": 0.9,
+          "kernel_circuits": 630,
+          "kernel_sim_s": 0.42,
+          "shots": 256
+        }
+      ],
+      "quantum_confusion_1024": {
+        "labels": [
+          "Hamsadhwani",
+          "Harikambhoji",
+          "Kalyani",
+          "Kharaharapriya",
+          "Mohanam",
+          "Shankarabharanam"
+        ],
+        "matrix": [
+          [
+            14,
+            0,
+            0,
+            0,
+            3,
+            1
+          ],
+          [
+            0,
+            5,
+            0,
+            6,
+            1,
+            6
+          ],
+          [
+            1,
+            0,
+            9,
+            0,
+            0,
+            8
+          ],
+          [
+            0,
+            5,
+            0,
+            12,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            16,
+            0
+          ],
+          [
+            3,
+            5,
+            7,
+            1,
+            2,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "shot_sweep_C": [
+    {
+      "shots": 16,
+      "acc_mean": 0.4753,
+      "acc_std": 0.1217
+    },
+    {
+      "shots": 32,
+      "acc_mean": 0.5123,
+      "acc_std": 0.1447
+    },
+    {
+      "shots": 64,
+      "acc_mean": 0.5463,
+      "acc_std": 0.1329
+    },
+    {
+      "shots": 128,
+      "acc_mean": 0.4969,
+      "acc_std": 0.0921
+    },
+    {
+      "shots": 256,
+      "acc_mean": 0.5309,
+      "acc_std": 0.1043
+    },
+    {
+      "shots": 512,
+      "acc_mean": 0.5185,
+      "acc_std": 0.0917
+    },
+    {
+      "shots": 1024,
+      "acc_mean": 0.534,
+      "acc_std": 0.1046
+    },
+    {
+      "shots": 4096,
+      "acc_mean": 0.5432,
+      "acc_std": 0.1096
+    },
+    {
+      "shots": "exact",
+      "acc_mean": 0.5463,
+      "acc_std": 0.1048
+    }
+  ],
+  "noisy_device_C": {
+    "model": "Quantum kernel SVM (noisy IBM fake device, 1,024 shots)",
+    "family": "Quantum ML",
+    "acc_mean": 0.5278,
+    "acc_std": 0.1179,
+    "f1_mean": 0.4989,
+    "f1_std": 0.1139,
+    "fit_ms_mean": 0.91,
+    "kernel_circuits": 630,
+    "sim_s": 5.2,
+    "mean_kernel_noisy": 0.7257,
+    "mean_kernel_exact": 0.7667
+  }
+}

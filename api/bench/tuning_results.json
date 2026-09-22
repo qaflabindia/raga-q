@@ -1,0 +1,486 @@
+{
+  "protocol": {
+    "outer": "stratified 3-fold x 3 repeats (same splits as benchmark.py)",
+    "inner": "stratified 3-fold on training clips only",
+    "quantum_space": {
+      "encodings": [
+        [
+          "swara12",
+          6
+        ],
+        [
+          "swara12",
+          12
+        ],
+        [
+          "swara24",
+          12
+        ]
+      ],
+      "layers": [
+        1,
+        2
+      ],
+      "entanglers": [
+        "cx",
+        "zz"
+      ],
+      "bandwidths": [
+        0.1,
+        0.2,
+        0.3,
+        0.5,
+        0.8
+      ],
+      "C": [
+        0.3,
+        1,
+        3,
+        10,
+        30
+      ]
+    }
+  },
+  "conditions": {
+    "B": {
+      "label": "12 ragas \u00b7 15 s \u00b7 auto sruti \u00b7 5 dB noise",
+      "tonic_correct": {
+        "v1_melody": 51,
+        "v2_drone": 68,
+        "clips": 72
+      },
+      "feature_s": 14.1,
+      "stages": [
+        {
+          "model": "v1 pipeline, default QSVM (exact)",
+          "acc_mean": 0.588,
+          "acc_std": 0.0604,
+          "f1_mean": 0.5421,
+          "f1_std": 0.0586
+        },
+        {
+          "model": "v1 pipeline, default QSVM (1,024 shots)",
+          "acc_mean": 0.6065,
+          "acc_std": 0.0593,
+          "f1_mean": 0.5677,
+          "f1_std": 0.0529
+        },
+        {
+          "model": "v2 tonic, default QSVM (exact)",
+          "acc_mean": 0.8426,
+          "acc_std": 0.0645,
+          "f1_mean": 0.8256,
+          "f1_std": 0.0765
+        },
+        {
+          "model": "v2 tonic, default QSVM (1,024 shots)",
+          "acc_mean": 0.8472,
+          "acc_std": 0.068,
+          "f1_mean": 0.8309,
+          "f1_std": 0.0803
+        },
+        {
+          "model": "v2 tonic, tuned QSVM (exact)",
+          "acc_mean": 0.8611,
+          "acc_std": 0.0651,
+          "f1_mean": 0.8423,
+          "f1_std": 0.0804
+        },
+        {
+          "model": "v2 tonic, tuned QSVM (1,024 shots)",
+          "acc_mean": 0.8519,
+          "acc_std": 0.0738,
+          "f1_mean": 0.8299,
+          "f1_std": 0.0869
+        }
+      ],
+      "quantum_search": {
+        "configs": 300,
+        "kernels": 60,
+        "kernel_sim_s": 6.2,
+        "chosen_per_split": [
+          {
+            "features": "swara12",
+            "qubits": 6,
+            "layers": 1,
+            "entangler": "zz",
+            "bandwidth": 0.2,
+            "C": 1
+          },
+          {
+            "features": "swara12",
+            "qubits": 6,
+            "layers": 2,
+            "entangler": "zz",
+            "bandwidth": 0.1,
+            "C": 10
+          },
+          {
+            "features": "swara24",
+            "qubits": 12,
+            "layers": 1,
+            "entangler": "zz",
+            "bandwidth": 0.5,
+            "C": 1
+          },
+          {
+            "features": "swara12",
+            "qubits": 12,
+            "layers": 1,
+            "entangler": "zz",
+            "bandwidth": 0.2,
+            "C": 10
+          },
+          {
+            "features": "swara24",
+            "qubits": 12,
+            "layers": 1,
+            "entangler": "zz",
+            "bandwidth": 0.2,
+            "C": 10
+          },
+          {
+            "features": "swara24",
+            "qubits": 12,
+            "layers": 1,
+            "entangler": "cx",
+            "bandwidth": 0.3,
+            "C": 3
+          },
+          {
+            "features": "swara12",
+            "qubits": 6,
+            "layers": 1,
+            "entangler": "zz",
+            "bandwidth": 0.1,
+            "C": 30
+          },
+          {
+            "features": "swara12",
+            "qubits": 12,
+            "layers": 2,
+            "entangler": "zz",
+            "bandwidth": 0.2,
+            "C": 10
+          },
+          {
+            "features": "swara24",
+            "qubits": 12,
+            "layers": 1,
+            "entangler": "zz",
+            "bandwidth": 0.5,
+            "C": 1
+          }
+        ],
+        "most_chosen": {
+          "C": 1,
+          "bandwidth": 0.5,
+          "entangler": "zz",
+          "features": "swara24",
+          "layers": 1,
+          "qubits": 12
+        },
+        "most_chosen_count": 2
+      },
+      "classical_tuned": [
+        {
+          "model": "Linear SVM (tuned)",
+          "acc_mean": 0.8704,
+          "acc_std": 0.0571,
+          "f1_mean": 0.8546,
+          "f1_std": 0.0668,
+          "most_chosen": {
+            "C": 10,
+            "features": "swara12",
+            "transform": "sqrt"
+          },
+          "most_chosen_count": 4
+        },
+        {
+          "model": "Logistic regression (tuned)",
+          "acc_mean": 0.8565,
+          "acc_std": 0.0398,
+          "f1_mean": 0.842,
+          "f1_std": 0.0483,
+          "most_chosen": {
+            "C": 10,
+            "features": "swara12",
+            "transform": "sqrt"
+          },
+          "most_chosen_count": 4
+        },
+        {
+          "model": "RBF SVM (tuned)",
+          "acc_mean": 0.8565,
+          "acc_std": 0.0593,
+          "f1_mean": 0.8401,
+          "f1_std": 0.0726,
+          "most_chosen": {
+            "C": 10,
+            "features": "swara12",
+            "gamma": 0.3,
+            "transform": "sqrt"
+          },
+          "most_chosen_count": 3
+        },
+        {
+          "model": "Random forest (tuned)",
+          "acc_mean": 0.8935,
+          "acc_std": 0.0207,
+          "f1_mean": 0.8886,
+          "f1_std": 0.0208,
+          "most_chosen": {
+            "features": "swara12",
+            "max_depth": null,
+            "max_features": 0.5,
+            "transform": "sqrt"
+          },
+          "most_chosen_count": 4
+        },
+        {
+          "model": "k-NN (tuned)",
+          "acc_mean": 0.8287,
+          "acc_std": 0.0536,
+          "f1_mean": 0.808,
+          "f1_std": 0.056,
+          "most_chosen": {
+            "features": "swara12",
+            "k": 1,
+            "transform": "sqrt"
+          },
+          "most_chosen_count": 7
+        }
+      ]
+    },
+    "C": {
+      "label": "6 close ragas \u00b7 15 s \u00b7 auto sruti \u00b7 5 dB noise",
+      "tonic_correct": {
+        "v1_melody": 23,
+        "v2_drone": 32,
+        "clips": 36
+      },
+      "feature_s": 7.8,
+      "stages": [
+        {
+          "model": "v1 pipeline, default QSVM (exact)",
+          "acc_mean": 0.5463,
+          "acc_std": 0.1048,
+          "f1_mean": 0.5137,
+          "f1_std": 0.1096
+        },
+        {
+          "model": "v1 pipeline, default QSVM (1,024 shots)",
+          "acc_mean": 0.5185,
+          "acc_std": 0.1348,
+          "f1_mean": 0.4994,
+          "f1_std": 0.1251
+        },
+        {
+          "model": "v2 tonic, default QSVM (exact)",
+          "acc_mean": 0.7963,
+          "acc_std": 0.1119,
+          "f1_mean": 0.7864,
+          "f1_std": 0.121
+        },
+        {
+          "model": "v2 tonic, default QSVM (1,024 shots)",
+          "acc_mean": 0.787,
+          "acc_std": 0.1119,
+          "f1_mean": 0.7728,
+          "f1_std": 0.123
+        },
+        {
+          "model": "v2 tonic, tuned QSVM (exact)",
+          "acc_mean": 0.7778,
+          "acc_std": 0.0878,
+          "f1_mean": 0.7586,
+          "f1_std": 0.0993
+        },
+        {
+          "model": "v2 tonic, tuned QSVM (1,024 shots)",
+          "acc_mean": 0.7593,
+          "acc_std": 0.0828,
+          "f1_mean": 0.7296,
+          "f1_std": 0.0957
+        }
+      ],
+      "quantum_search": {
+        "configs": 300,
+        "kernels": 60,
+        "kernel_sim_s": 15.3,
+        "chosen_per_split": [
+          {
+            "features": "swara12",
+            "qubits": 12,
+            "layers": 1,
+            "entangler": "cx",
+            "bandwidth": 0.8,
+            "C": 1
+          },
+          {
+            "features": "swara12",
+            "qubits": 6,
+            "layers": 1,
+            "entangler": "cx",
+            "bandwidth": 0.2,
+            "C": 10
+          },
+          {
+            "features": "swara12",
+            "qubits": 12,
+            "layers": 1,
+            "entangler": "zz",
+            "bandwidth": 0.3,
+            "C": 3
+          },
+          {
+            "features": "swara12",
+            "qubits": 12,
+            "layers": 1,
+            "entangler": "zz",
+            "bandwidth": 0.3,
+            "C": 1
+          },
+          {
+            "features": "swara12",
+            "qubits": 6,
+            "layers": 2,
+            "entangler": "cx",
+            "bandwidth": 0.1,
+            "C": 1
+          },
+          {
+            "features": "swara12",
+            "qubits": 6,
+            "layers": 1,
+            "entangler": "zz",
+            "bandwidth": 0.1,
+            "C": 30
+          },
+          {
+            "features": "swara12",
+            "qubits": 6,
+            "layers": 2,
+            "entangler": "cx",
+            "bandwidth": 0.1,
+            "C": 30
+          },
+          {
+            "features": "swara12",
+            "qubits": 6,
+            "layers": 1,
+            "entangler": "cx",
+            "bandwidth": 0.2,
+            "C": 1
+          },
+          {
+            "features": "swara12",
+            "qubits": 6,
+            "layers": 2,
+            "entangler": "zz",
+            "bandwidth": 0.2,
+            "C": 3
+          }
+        ],
+        "most_chosen": {
+          "C": 1,
+          "bandwidth": 0.8,
+          "entangler": "cx",
+          "features": "swara12",
+          "layers": 1,
+          "qubits": 12
+        },
+        "most_chosen_count": 1
+      },
+      "classical_tuned": [
+        {
+          "model": "Linear SVM (tuned)",
+          "acc_mean": 0.8056,
+          "acc_std": 0.0786,
+          "f1_mean": 0.7692,
+          "f1_std": 0.0928,
+          "most_chosen": {
+            "C": 1,
+            "features": "swara12",
+            "transform": "sqrt"
+          },
+          "most_chosen_count": 5
+        },
+        {
+          "model": "Logistic regression (tuned)",
+          "acc_mean": 0.8333,
+          "acc_std": 0.0786,
+          "f1_mean": 0.813,
+          "f1_std": 0.0943,
+          "most_chosen": {
+            "C": 10,
+            "features": "swara12",
+            "transform": "sqrt"
+          },
+          "most_chosen_count": 8
+        },
+        {
+          "model": "RBF SVM (tuned)",
+          "acc_mean": 0.7778,
+          "acc_std": 0.1242,
+          "f1_mean": 0.7648,
+          "f1_std": 0.1307,
+          "most_chosen": {
+            "C": 1,
+            "features": "swara12",
+            "gamma": 0.3,
+            "transform": "sqrt"
+          },
+          "most_chosen_count": 3
+        },
+        {
+          "model": "Random forest (tuned)",
+          "acc_mean": 0.8704,
+          "acc_std": 0.0414,
+          "f1_mean": 0.858,
+          "f1_std": 0.0509,
+          "most_chosen": {
+            "features": "swara12",
+            "max_depth": null,
+            "max_features": 0.5,
+            "transform": "sqrt"
+          },
+          "most_chosen_count": 5
+        },
+        {
+          "model": "k-NN (tuned)",
+          "acc_mean": 0.7407,
+          "acc_std": 0.1072,
+          "f1_mean": 0.7167,
+          "f1_std": 0.1182,
+          "most_chosen": {
+            "features": "swara12",
+            "k": 1,
+            "transform": "sqrt"
+          },
+          "most_chosen_count": 8
+        }
+      ],
+      "noisy_device": {
+        "model": "v2 tonic, tuned QSVM config on noisy IBM fake device (1,024 shots)",
+        "acc_mean": 0.8148,
+        "acc_std": 0.0944,
+        "f1_mean": 0.7952,
+        "f1_std": 0.1061,
+        "device": "FakeTorino (133 qubits)",
+        "config": {
+          "C": 1,
+          "bandwidth": 0.8,
+          "entangler": "cx",
+          "features": "swara12",
+          "layers": 1,
+          "qubits": 12
+        },
+        "circuits": 630,
+        "sim_s": 897.7,
+        "mean_kernel_noisy": 0.1462,
+        "mean_kernel_exact": 0.1715
+      }
+    }
+  }
+}

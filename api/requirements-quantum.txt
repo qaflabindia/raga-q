@@ -1,0 +1,5 @@
+# Optional provider SDKs - install only the ones you use
+qiskit==2.5.2
+qiskit-aer==0.17.2
+qiskit-ibm-runtime==0.49.0
+amazon-braket-sdk==1.127.1

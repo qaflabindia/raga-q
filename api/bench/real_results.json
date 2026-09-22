@@ -1,0 +1,1149 @@
+{
+  "source": "https://github.com/GaneshTS06/Raga-Classifier (audio/wav; no licence file)",
+  "candidates": [
+    "Abhogi",
+    "Hindolam",
+    "Kalyani",
+    "Madhyamavati",
+    "Mayamalavagowla",
+    "Mohanam",
+    "Pantuvarali",
+    "Shankarabharanam",
+    "Shanmukhapriya",
+    "Vasantha"
+  ],
+  "summary": {
+    "sruti D (entered)": {
+      "classical": {
+        "correct": 10,
+        "of": 10,
+        "ci95": [
+          0.7225,
+          1.0
+        ],
+        "top2": 10
+      },
+      "quantum": {
+        "correct": 9,
+        "of": 10,
+        "ci95": [
+          0.5958,
+          0.9821
+        ],
+        "top2": 10
+      },
+      "quantum_presence": {
+        "correct": 10,
+        "of": 10,
+        "ci95": [
+          0.7225,
+          1.0
+        ],
+        "top2": 10
+      },
+      "tonic_within_40_cents": 10
+    },
+    "v2 drone detector": {
+      "classical": {
+        "correct": 8,
+        "of": 10,
+        "ci95": [
+          0.4902,
+          0.9433
+        ],
+        "top2": 8
+      },
+      "quantum": {
+        "correct": 7,
+        "of": 10,
+        "ci95": [
+          0.3968,
+          0.8922
+        ],
+        "top2": 8
+      },
+      "quantum_presence": {
+        "correct": 7,
+        "of": 10,
+        "ci95": [
+          0.3968,
+          0.8922
+        ],
+        "top2": 8
+      },
+      "tonic_within_40_cents": 8
+    },
+    "lowest sustained note": {
+      "classical": {
+        "correct": 9,
+        "of": 10,
+        "ci95": [
+          0.5958,
+          0.9821
+        ],
+        "top2": 9
+      },
+      "quantum": {
+        "correct": 8,
+        "of": 10,
+        "ci95": [
+          0.4902,
+          0.9433
+        ],
+        "top2": 9
+      },
+      "quantum_presence": {
+        "correct": 9,
+        "of": 10,
+        "ci95": [
+          0.5958,
+          0.9821
+        ],
+        "top2": 9
+      },
+      "tonic_within_40_cents": 9
+    }
+  },
+  "recordings": [
+    {
+      "file": "aboghi.wav",
+      "raga": "Abhogi",
+      "seconds": 7.2,
+      "sruti D (entered)": {
+        "tonic_hz": 293.66,
+        "tonic_error_cents": 0.0,
+        "profile": [
+          0.865,
+          0.0,
+          0.834,
+          0.902,
+          0.0,
+          0.898,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.073,
+          0.022
+        ],
+        "classical_pred": "Abhogi",
+        "quantum_pred": "Abhogi",
+        "classical_top2": [
+          "Abhogi",
+          "Shankarabharanam"
+        ],
+        "quantum_top2": [
+          "Abhogi",
+          "Madhyamavati"
+        ],
+        "quantum_presence_pred": "Abhogi",
+        "quantum_presence_top2": [
+          "Abhogi",
+          "Madhyamavati"
+        ]
+      },
+      "v2 drone detector": {
+        "tonic_hz": 123.47,
+        "tonic_error_cents": 300.0,
+        "profile": [
+          1.0,
+          0.073,
+          0.022,
+          0.865,
+          0.0,
+          0.834,
+          0.902,
+          0.0,
+          0.898,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "classical_pred": "Hindolam",
+        "quantum_pred": "Hindolam",
+        "classical_top2": [
+          "Hindolam",
+          "Shanmukhapriya"
+        ],
+        "quantum_top2": [
+          "Hindolam",
+          "Shanmukhapriya"
+        ],
+        "quantum_presence_pred": "Hindolam",
+        "quantum_presence_top2": [
+          "Hindolam",
+          "Shanmukhapriya"
+        ]
+      },
+      "lowest sustained note": {
+        "tonic_hz": 294.94,
+        "tonic_error_cents": 7.5,
+        "profile": [
+          0.865,
+          0.0,
+          0.834,
+          0.902,
+          0.0,
+          0.898,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.073,
+          0.022
+        ],
+        "classical_pred": "Abhogi",
+        "quantum_pred": "Abhogi",
+        "classical_top2": [
+          "Abhogi",
+          "Shankarabharanam"
+        ],
+        "quantum_top2": [
+          "Abhogi",
+          "Madhyamavati"
+        ],
+        "quantum_presence_pred": "Abhogi",
+        "quantum_presence_top2": [
+          "Abhogi",
+          "Madhyamavati"
+        ]
+      }
+    },
+    {
+      "file": "hindolam.wav",
+      "raga": "Hindolam",
+      "seconds": 6.4,
+      "sruti D (entered)": {
+        "tonic_hz": 293.66,
+        "tonic_error_cents": 0.0,
+        "profile": [
+          0.676,
+          0.0,
+          0.0,
+          0.776,
+          0.0,
+          0.943,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.83,
+          0.0
+        ],
+        "classical_pred": "Hindolam",
+        "quantum_pred": "Hindolam",
+        "classical_top2": [
+          "Hindolam",
+          "Shanmukhapriya"
+        ],
+        "quantum_top2": [
+          "Hindolam",
+          "Abhogi"
+        ],
+        "quantum_presence_pred": "Hindolam",
+        "quantum_presence_top2": [
+          "Hindolam",
+          "Madhyamavati"
+        ]
+      },
+      "v2 drone detector": {
+        "tonic_hz": 146.83,
+        "tonic_error_cents": 0.0,
+        "profile": [
+          0.676,
+          0.0,
+          0.0,
+          0.776,
+          0.0,
+          0.943,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.83,
+          0.0
+        ],
+        "classical_pred": "Hindolam",
+        "quantum_pred": "Hindolam",
+        "classical_top2": [
+          "Hindolam",
+          "Shanmukhapriya"
+        ],
+        "quantum_top2": [
+          "Hindolam",
+          "Abhogi"
+        ],
+        "quantum_presence_pred": "Hindolam",
+        "quantum_presence_top2": [
+          "Hindolam",
+          "Madhyamavati"
+        ]
+      },
+      "lowest sustained note": {
+        "tonic_hz": 294.94,
+        "tonic_error_cents": 7.5,
+        "profile": [
+          0.676,
+          0.0,
+          0.0,
+          0.776,
+          0.0,
+          0.943,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.83,
+          0.0
+        ],
+        "classical_pred": "Hindolam",
+        "quantum_pred": "Hindolam",
+        "classical_top2": [
+          "Hindolam",
+          "Shanmukhapriya"
+        ],
+        "quantum_top2": [
+          "Hindolam",
+          "Abhogi"
+        ],
+        "quantum_presence_pred": "Hindolam",
+        "quantum_presence_top2": [
+          "Hindolam",
+          "Madhyamavati"
+        ]
+      }
+    },
+    {
+      "file": "kalyani.wav",
+      "raga": "Kalyani",
+      "seconds": 12.9,
+      "sruti D (entered)": {
+        "tonic_hz": 293.66,
+        "tonic_error_cents": 0.0,
+        "profile": [
+          1.0,
+          0.0,
+          0.859,
+          0.0,
+          0.979,
+          0.0,
+          0.992,
+          0.245,
+          0.0,
+          0.81,
+          0.0,
+          0.454
+        ],
+        "classical_pred": "Kalyani",
+        "quantum_pred": "Kalyani",
+        "classical_top2": [
+          "Kalyani",
+          "Mohanam"
+        ],
+        "quantum_top2": [
+          "Kalyani",
+          "Shankarabharanam"
+        ],
+        "quantum_presence_pred": "Kalyani",
+        "quantum_presence_top2": [
+          "Kalyani",
+          "Shankarabharanam"
+        ]
+      },
+      "v2 drone detector": {
+        "tonic_hz": 145.99,
+        "tonic_error_cents": 9.9,
+        "profile": [
+          1.0,
+          0.0,
+          0.859,
+          0.0,
+          0.979,
+          0.0,
+          0.955,
+          0.282,
+          0.0,
+          0.81,
+          0.0,
+          0.454
+        ],
+        "classical_pred": "Kalyani",
+        "quantum_pred": "Kalyani",
+        "classical_top2": [
+          "Kalyani",
+          "Mohanam"
+        ],
+        "quantum_top2": [
+          "Kalyani",
+          "Shankarabharanam"
+        ],
+        "quantum_presence_pred": "Kalyani",
+        "quantum_presence_top2": [
+          "Kalyani",
+          "Shankarabharanam"
+        ]
+      },
+      "lowest sustained note": {
+        "tonic_hz": 293.24,
+        "tonic_error_cents": 2.5,
+        "profile": [
+          1.0,
+          0.0,
+          0.859,
+          0.0,
+          0.979,
+          0.0,
+          0.992,
+          0.245,
+          0.0,
+          0.81,
+          0.0,
+          0.454
+        ],
+        "classical_pred": "Kalyani",
+        "quantum_pred": "Kalyani",
+        "classical_top2": [
+          "Kalyani",
+          "Mohanam"
+        ],
+        "quantum_top2": [
+          "Kalyani",
+          "Shankarabharanam"
+        ],
+        "quantum_presence_pred": "Kalyani",
+        "quantum_presence_top2": [
+          "Kalyani",
+          "Shankarabharanam"
+        ]
+      }
+    },
+    {
+      "file": "madhyamavathi.wav",
+      "raga": "Madhyamavati",
+      "seconds": 7.0,
+      "sruti D (entered)": {
+        "tonic_hz": 293.66,
+        "tonic_error_cents": 0.0,
+        "profile": [
+          1.0,
+          0.0,
+          0.969,
+          0.0,
+          0.0,
+          0.969,
+          0.0,
+          0.722,
+          0.0,
+          0.0,
+          0.804,
+          0.0
+        ],
+        "classical_pred": "Madhyamavati",
+        "quantum_pred": "Madhyamavati",
+        "classical_top2": [
+          "Madhyamavati",
+          "Shankarabharanam"
+        ],
+        "quantum_top2": [
+          "Madhyamavati",
+          "Abhogi"
+        ],
+        "quantum_presence_pred": "Madhyamavati",
+        "quantum_presence_top2": [
+          "Madhyamavati",
+          "Shanmukhapriya"
+        ]
+      },
+      "v2 drone detector": {
+        "tonic_hz": 146.83,
+        "tonic_error_cents": 0.0,
+        "profile": [
+          1.0,
+          0.0,
+          0.969,
+          0.0,
+          0.0,
+          0.969,
+          0.0,
+          0.722,
+          0.0,
+          0.0,
+          0.804,
+          0.0
+        ],
+        "classical_pred": "Madhyamavati",
+        "quantum_pred": "Madhyamavati",
+        "classical_top2": [
+          "Madhyamavati",
+          "Shankarabharanam"
+        ],
+        "quantum_top2": [
+          "Madhyamavati",
+          "Abhogi"
+        ],
+        "quantum_presence_pred": "Madhyamavati",
+        "quantum_presence_top2": [
+          "Madhyamavati",
+          "Shanmukhapriya"
+        ]
+      },
+      "lowest sustained note": {
+        "tonic_hz": 293.24,
+        "tonic_error_cents": 2.5,
+        "profile": [
+          1.0,
+          0.0,
+          0.969,
+          0.0,
+          0.0,
+          0.969,
+          0.0,
+          0.722,
+          0.0,
+          0.0,
+          0.804,
+          0.0
+        ],
+        "classical_pred": "Madhyamavati",
+        "quantum_pred": "Madhyamavati",
+        "classical_top2": [
+          "Madhyamavati",
+          "Shankarabharanam"
+        ],
+        "quantum_top2": [
+          "Madhyamavati",
+          "Abhogi"
+        ],
+        "quantum_presence_pred": "Madhyamavati",
+        "quantum_presence_top2": [
+          "Madhyamavati",
+          "Shanmukhapriya"
+        ]
+      }
+    },
+    {
+      "file": "mayamalavagowla.wav",
+      "raga": "Mayamalavagowla",
+      "seconds": 10.6,
+      "sruti D (entered)": {
+        "tonic_hz": 293.66,
+        "tonic_error_cents": 0.0,
+        "profile": [
+          1.0,
+          0.878,
+          0.0,
+          0.0,
+          0.798,
+          0.782,
+          0.0,
+          0.923,
+          0.643,
+          0.0,
+          0.0,
+          0.374
+        ],
+        "classical_pred": "Mayamalavagowla",
+        "quantum_pred": "Mayamalavagowla",
+        "classical_top2": [
+          "Mayamalavagowla",
+          "Pantuvarali"
+        ],
+        "quantum_top2": [
+          "Mayamalavagowla",
+          "Pantuvarali"
+        ],
+        "quantum_presence_pred": "Mayamalavagowla",
+        "quantum_presence_top2": [
+          "Mayamalavagowla",
+          "Pantuvarali"
+        ]
+      },
+      "v2 drone detector": {
+        "tonic_hz": 147.68,
+        "tonic_error_cents": 10.0,
+        "profile": [
+          0.882,
+          0.597,
+          0.0,
+          0.0,
+          0.628,
+          0.616,
+          0.0,
+          1.0,
+          0.233,
+          0.0,
+          0.0,
+          0.294
+        ],
+        "classical_pred": "Mayamalavagowla",
+        "quantum_pred": "Mayamalavagowla",
+        "classical_top2": [
+          "Mayamalavagowla",
+          "Pantuvarali"
+        ],
+        "quantum_top2": [
+          "Mayamalavagowla",
+          "Pantuvarali"
+        ],
+        "quantum_presence_pred": "Mayamalavagowla",
+        "quantum_presence_top2": [
+          "Mayamalavagowla",
+          "Pantuvarali"
+        ]
+      },
+      "lowest sustained note": {
+        "tonic_hz": 293.24,
+        "tonic_error_cents": 2.5,
+        "profile": [
+          1.0,
+          0.878,
+          0.0,
+          0.0,
+          0.798,
+          0.782,
+          0.0,
+          0.923,
+          0.643,
+          0.0,
+          0.0,
+          0.374
+        ],
+        "classical_pred": "Mayamalavagowla",
+        "quantum_pred": "Mayamalavagowla",
+        "classical_top2": [
+          "Mayamalavagowla",
+          "Pantuvarali"
+        ],
+        "quantum_top2": [
+          "Mayamalavagowla",
+          "Pantuvarali"
+        ],
+        "quantum_presence_pred": "Mayamalavagowla",
+        "quantum_presence_top2": [
+          "Mayamalavagowla",
+          "Pantuvarali"
+        ]
+      }
+    },
+    {
+      "file": "mohanam.wav",
+      "raga": "Mohanam",
+      "seconds": 5.7,
+      "sruti D (entered)": {
+        "tonic_hz": 293.66,
+        "tonic_error_cents": 0.0,
+        "profile": [
+          1.0,
+          0.0,
+          0.644,
+          0.0,
+          0.73,
+          0.0,
+          0.0,
+          0.273,
+          0.0,
+          0.788,
+          0.0,
+          0.0
+        ],
+        "classical_pred": "Mohanam",
+        "quantum_pred": "Mohanam",
+        "classical_top2": [
+          "Mohanam",
+          "Shankarabharanam"
+        ],
+        "quantum_top2": [
+          "Mohanam",
+          "Shankarabharanam"
+        ],
+        "quantum_presence_pred": "Mohanam",
+        "quantum_presence_top2": [
+          "Mohanam",
+          "Shankarabharanam"
+        ]
+      },
+      "v2 drone detector": {
+        "tonic_hz": 147.68,
+        "tonic_error_cents": 10.0,
+        "profile": [
+          1.0,
+          0.0,
+          0.644,
+          0.0,
+          0.73,
+          0.0,
+          0.0,
+          0.273,
+          0.0,
+          0.788,
+          0.0,
+          0.0
+        ],
+        "classical_pred": "Mohanam",
+        "quantum_pred": "Mohanam",
+        "classical_top2": [
+          "Mohanam",
+          "Shankarabharanam"
+        ],
+        "quantum_top2": [
+          "Mohanam",
+          "Shankarabharanam"
+        ],
+        "quantum_presence_pred": "Mohanam",
+        "quantum_presence_top2": [
+          "Mohanam",
+          "Shankarabharanam"
+        ]
+      },
+      "lowest sustained note": {
+        "tonic_hz": 294.94,
+        "tonic_error_cents": 7.5,
+        "profile": [
+          1.0,
+          0.0,
+          0.644,
+          0.0,
+          0.73,
+          0.0,
+          0.0,
+          0.273,
+          0.0,
+          0.788,
+          0.0,
+          0.0
+        ],
+        "classical_pred": "Mohanam",
+        "quantum_pred": "Mohanam",
+        "classical_top2": [
+          "Mohanam",
+          "Shankarabharanam"
+        ],
+        "quantum_top2": [
+          "Mohanam",
+          "Shankarabharanam"
+        ],
+        "quantum_presence_pred": "Mohanam",
+        "quantum_presence_top2": [
+          "Mohanam",
+          "Shankarabharanam"
+        ]
+      }
+    },
+    {
+      "file": "panthuvarali.wav",
+      "raga": "Pantuvarali",
+      "seconds": 9.5,
+      "sruti D (entered)": {
+        "tonic_hz": 293.66,
+        "tonic_error_cents": 0.0,
+        "profile": [
+          1.0,
+          0.574,
+          0.0,
+          0.0,
+          0.796,
+          0.021,
+          0.83,
+          0.499,
+          0.727,
+          0.0,
+          0.0,
+          0.398
+        ],
+        "classical_pred": "Pantuvarali",
+        "quantum_pred": "Pantuvarali",
+        "classical_top2": [
+          "Pantuvarali",
+          "Mayamalavagowla"
+        ],
+        "quantum_top2": [
+          "Pantuvarali",
+          "Mayamalavagowla"
+        ],
+        "quantum_presence_pred": "Pantuvarali",
+        "quantum_presence_top2": [
+          "Pantuvarali",
+          "Mayamalavagowla"
+        ]
+      },
+      "v2 drone detector": {
+        "tonic_hz": 148.54,
+        "tonic_error_cents": 20.0,
+        "profile": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.506,
+          0.026,
+          0.515,
+          0.576,
+          0.202,
+          0.0,
+          0.0,
+          0.253
+        ],
+        "classical_pred": "Pantuvarali",
+        "quantum_pred": "Pantuvarali",
+        "classical_top2": [
+          "Pantuvarali",
+          "Kalyani"
+        ],
+        "quantum_top2": [
+          "Pantuvarali",
+          "Mayamalavagowla"
+        ],
+        "quantum_presence_pred": "Pantuvarali",
+        "quantum_presence_top2": [
+          "Pantuvarali",
+          "Mayamalavagowla"
+        ]
+      },
+      "lowest sustained note": {
+        "tonic_hz": 293.24,
+        "tonic_error_cents": 2.5,
+        "profile": [
+          1.0,
+          0.574,
+          0.0,
+          0.0,
+          0.796,
+          0.021,
+          0.83,
+          0.499,
+          0.727,
+          0.0,
+          0.0,
+          0.398
+        ],
+        "classical_pred": "Pantuvarali",
+        "quantum_pred": "Pantuvarali",
+        "classical_top2": [
+          "Pantuvarali",
+          "Mayamalavagowla"
+        ],
+        "quantum_top2": [
+          "Pantuvarali",
+          "Mayamalavagowla"
+        ],
+        "quantum_presence_pred": "Pantuvarali",
+        "quantum_presence_top2": [
+          "Pantuvarali",
+          "Mayamalavagowla"
+        ]
+      }
+    },
+    {
+      "file": "sankara.wav",
+      "raga": "Shankarabharanam",
+      "seconds": 8.8,
+      "sruti D (entered)": {
+        "tonic_hz": 293.66,
+        "tonic_error_cents": 0.0,
+        "profile": [
+          1.0,
+          0.0,
+          0.824,
+          0.0,
+          0.786,
+          0.74,
+          0.0,
+          0.429,
+          0.0,
+          0.681,
+          0.0,
+          0.084
+        ],
+        "classical_pred": "Shankarabharanam",
+        "quantum_pred": "Mohanam",
+        "classical_top2": [
+          "Shankarabharanam",
+          "Mohanam"
+        ],
+        "quantum_top2": [
+          "Mohanam",
+          "Shankarabharanam"
+        ],
+        "quantum_presence_pred": "Shankarabharanam",
+        "quantum_presence_top2": [
+          "Shankarabharanam",
+          "Mohanam"
+        ]
+      },
+      "v2 drone detector": {
+        "tonic_hz": 145.15,
+        "tonic_error_cents": 19.9,
+        "profile": [
+          0.926,
+          0.364,
+          1.0,
+          0.0,
+          0.953,
+          0.898,
+          0.0,
+          0.521,
+          0.0,
+          0.826,
+          0.0,
+          0.025
+        ],
+        "classical_pred": "Shankarabharanam",
+        "quantum_pred": "Mohanam",
+        "classical_top2": [
+          "Shankarabharanam",
+          "Mohanam"
+        ],
+        "quantum_top2": [
+          "Mohanam",
+          "Shankarabharanam"
+        ],
+        "quantum_presence_pred": "Mohanam",
+        "quantum_presence_top2": [
+          "Mohanam",
+          "Shankarabharanam"
+        ]
+      },
+      "lowest sustained note": {
+        "tonic_hz": 294.94,
+        "tonic_error_cents": 7.5,
+        "profile": [
+          1.0,
+          0.0,
+          0.824,
+          0.0,
+          0.786,
+          0.74,
+          0.0,
+          0.429,
+          0.0,
+          0.681,
+          0.0,
+          0.084
+        ],
+        "classical_pred": "Shankarabharanam",
+        "quantum_pred": "Mohanam",
+        "classical_top2": [
+          "Shankarabharanam",
+          "Mohanam"
+        ],
+        "quantum_top2": [
+          "Mohanam",
+          "Shankarabharanam"
+        ],
+        "quantum_presence_pred": "Shankarabharanam",
+        "quantum_presence_top2": [
+          "Shankarabharanam",
+          "Mohanam"
+        ]
+      }
+    },
+    {
+      "file": "shanmug.wav",
+      "raga": "Shanmukhapriya",
+      "seconds": 9.8,
+      "sruti D (entered)": {
+        "tonic_hz": 293.66,
+        "tonic_error_cents": 0.0,
+        "profile": [
+          0.333,
+          0.0,
+          0.585,
+          0.598,
+          0.019,
+          0.0,
+          0.531,
+          1.0,
+          0.889,
+          0.0,
+          0.648,
+          0.0
+        ],
+        "classical_pred": "Shanmukhapriya",
+        "quantum_pred": "Shanmukhapriya",
+        "classical_top2": [
+          "Shanmukhapriya",
+          "Madhyamavati"
+        ],
+        "quantum_top2": [
+          "Shanmukhapriya",
+          "Madhyamavati"
+        ],
+        "quantum_presence_pred": "Shanmukhapriya",
+        "quantum_presence_top2": [
+          "Shanmukhapriya",
+          "Madhyamavati"
+        ]
+      },
+      "v2 drone detector": {
+        "tonic_hz": 109.37,
+        "tonic_error_cents": 509.9,
+        "profile": [
+          1.0,
+          0.889,
+          0.0,
+          0.648,
+          0.0,
+          0.333,
+          0.0,
+          0.585,
+          0.598,
+          0.019,
+          0.0,
+          0.531
+        ],
+        "classical_pred": "Mayamalavagowla",
+        "quantum_pred": "Mayamalavagowla",
+        "classical_top2": [
+          "Mayamalavagowla",
+          "Pantuvarali"
+        ],
+        "quantum_top2": [
+          "Mayamalavagowla",
+          "Hindolam"
+        ],
+        "quantum_presence_pred": "Mayamalavagowla",
+        "quantum_presence_top2": [
+          "Mayamalavagowla",
+          "Hindolam"
+        ]
+      },
+      "lowest sustained note": {
+        "tonic_hz": 323.5,
+        "tonic_error_cents": 167.5,
+        "profile": [
+          0.585,
+          0.598,
+          0.019,
+          0.0,
+          0.531,
+          1.0,
+          0.889,
+          0.0,
+          0.648,
+          0.0,
+          0.333,
+          0.0
+        ],
+        "classical_pred": "Mayamalavagowla",
+        "quantum_pred": "Pantuvarali",
+        "classical_top2": [
+          "Mayamalavagowla",
+          "Pantuvarali"
+        ],
+        "quantum_top2": [
+          "Pantuvarali",
+          "Hindolam"
+        ],
+        "quantum_presence_pred": "Pantuvarali",
+        "quantum_presence_top2": [
+          "Pantuvarali",
+          "Hindolam"
+        ]
+      }
+    },
+    {
+      "file": "vasantha.wav",
+      "raga": "Vasantha",
+      "seconds": 9.4,
+      "sruti D (entered)": {
+        "tonic_hz": 293.66,
+        "tonic_error_cents": 0.0,
+        "profile": [
+          1.0,
+          0.626,
+          0.0,
+          0.0,
+          0.635,
+          0.622,
+          0.0,
+          0.0,
+          0.0,
+          0.583,
+          0.0,
+          0.445
+        ],
+        "classical_pred": "Vasantha",
+        "quantum_pred": "Vasantha",
+        "classical_top2": [
+          "Vasantha",
+          "Mayamalavagowla"
+        ],
+        "quantum_top2": [
+          "Vasantha",
+          "Shankarabharanam"
+        ],
+        "quantum_presence_pred": "Vasantha",
+        "quantum_presence_top2": [
+          "Vasantha",
+          "Shankarabharanam"
+        ]
+      },
+      "v2 drone detector": {
+        "tonic_hz": 145.99,
+        "tonic_error_cents": 9.9,
+        "profile": [
+          1.0,
+          0.448,
+          0.0,
+          0.0,
+          0.444,
+          0.435,
+          0.0,
+          0.0,
+          0.0,
+          0.408,
+          0.0,
+          0.0
+        ],
+        "classical_pred": "Vasantha",
+        "quantum_pred": "Vasantha",
+        "classical_top2": [
+          "Vasantha",
+          "Mayamalavagowla"
+        ],
+        "quantum_top2": [
+          "Vasantha",
+          "Abhogi"
+        ],
+        "quantum_presence_pred": "Vasantha",
+        "quantum_presence_top2": [
+          "Vasantha",
+          "Mohanam"
+        ]
+      },
+      "lowest sustained note": {
+        "tonic_hz": 293.24,
+        "tonic_error_cents": 2.5,
+        "profile": [
+          1.0,
+          0.626,
+          0.0,
+          0.0,
+          0.635,
+          0.622,
+          0.0,
+          0.0,
+          0.0,
+          0.583,
+          0.0,
+          0.445
+        ],
+        "classical_pred": "Vasantha",
+        "quantum_pred": "Vasantha",
+        "classical_top2": [
+          "Vasantha",
+          "Mayamalavagowla"
+        ],
+        "quantum_top2": [
+          "Vasantha",
+          "Shankarabharanam"
+        ],
+        "quantum_presence_pred": "Vasantha",
+        "quantum_presence_top2": [
+          "Vasantha",
+          "Shankarabharanam"
+        ]
+      }
+    }
+  ]
+}

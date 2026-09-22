@@ -1,0 +1,988 @@
+{
+  "C": {
+    "label": "6 close ragas \u00b7 15 s \u00b7 auto sruti \u00b7 5 dB noise",
+    "n_clips": 36,
+    "families": {
+      "QK": {
+        "acc_mean": 0.7685,
+        "acc_std": 0.0859,
+        "kind": "quantum"
+      },
+      "PQK": {
+        "acc_mean": 0.8426,
+        "acc_std": 0.1329,
+        "kind": "quantum"
+      },
+      "QKA": {
+        "acc_mean": 0.787,
+        "acc_std": 0.0693,
+        "kind": "quantum"
+      },
+      "HYB": {
+        "acc_mean": 0.7963,
+        "acc_std": 0.1309,
+        "kind": "hybrid"
+      },
+      "RBF-SVM": {
+        "acc_mean": 0.7778,
+        "acc_std": 0.1242,
+        "kind": "classical"
+      },
+      "ET": {
+        "acc_mean": 0.7685,
+        "acc_std": 0.0524,
+        "kind": "classical"
+      },
+      "HGB": {
+        "acc_mean": 0.7778,
+        "acc_std": 0.0393,
+        "kind": "classical"
+      },
+      "KNN": {
+        "acc_mean": 0.4074,
+        "acc_std": 0.144,
+        "kind": "classical"
+      },
+      "LR": {
+        "acc_mean": 0.7222,
+        "acc_std": 0.1416,
+        "kind": "classical"
+      },
+      "NC": {
+        "acc_mean": 0.8056,
+        "acc_std": 0.0878,
+        "kind": "classical"
+      },
+      "POLY": {
+        "acc_mean": 0.4167,
+        "acc_std": 0.0878,
+        "kind": "classical"
+      },
+      "RF": {
+        "acc_mean": 0.8704,
+        "acc_std": 0.0414,
+        "kind": "classical"
+      }
+    },
+    "headline": {
+      "auto_quantum_acc": 0.75,
+      "auto_classical_acc": 0.7778,
+      "quantum_chosen_families": [
+        "QKA",
+        "PQK",
+        "PQK",
+        "QKA",
+        "PQK",
+        "QKA",
+        "QKA",
+        "QK",
+        "QKA"
+      ],
+      "classical_chosen_families": [
+        "RBF-SVM",
+        "RBF-SVM",
+        "NC",
+        "RBF-SVM",
+        "RBF-SVM",
+        "RBF-SVM",
+        "NC",
+        "RBF-SVM",
+        "RBF-SVM"
+      ],
+      "quantum_only_correct": 7,
+      "classical_only_correct": 10,
+      "mcnemar_p": 0.6291,
+      "wilcoxon_p": 0.7188
+    },
+    "choices_sample": {
+      "QK": [
+        {
+          "setting": [
+            "QK",
+            "swara24",
+            1,
+            "zz",
+            0.2
+          ],
+          "C": 1,
+          "inner": 0.875
+        },
+        {
+          "setting": [
+            "QK",
+            "swara12",
+            1,
+            "cx",
+            0.2
+          ],
+          "C": 10,
+          "inner": 0.875
+        }
+      ],
+      "PQK": [
+        {
+          "setting": [
+            "PQK",
+            "swara24",
+            1,
+            "zz",
+            0.8,
+            0.25
+          ],
+          "C": 3,
+          "inner": 0.875
+        },
+        {
+          "setting": [
+            "PQK",
+            "swara24",
+            1,
+            "zz",
+            0.8,
+            0.25
+          ],
+          "C": 1,
+          "inner": 0.9166666666666666
+        }
+      ],
+      "QKA": [
+        {
+          "ent": "zz",
+          "bw": 0.5,
+          "C": 1,
+          "weights": [
+            1.08,
+            3.78,
+            1.32,
+            3.67,
+            1.56,
+            0.45,
+            4.43,
+            0.47,
+            0.0,
+            1.38,
+            1.02,
+            1.69
+          ],
+          "inner": 0.9166666666666666
+        },
+        {
+          "ent": "cx",
+          "bw": 0.3,
+          "C": 1,
+          "weights": [
+            0.0,
+            0.0,
+            0.01,
+            4.76,
+            0.5,
+            2.99,
+            3.16,
+            0.0,
+            0.0,
+            3.03,
+            5.22,
+            1.85
+          ],
+          "inner": 0.875
+        }
+      ],
+      "HYB": [
+        {
+          "alpha_quantum": 0.25,
+          "q": [
+            "QK",
+            "swara24",
+            1,
+            "zz",
+            0.2
+          ],
+          "rbf": [
+            "RBF",
+            "swara12",
+            2
+          ],
+          "C": 1
+        },
+        {
+          "alpha_quantum": 0.75,
+          "q": [
+            "PQK",
+            "swara24",
+            1,
+            "zz",
+            0.8,
+            0.25
+          ],
+          "rbf": [
+            "RBF",
+            "swara12",
+            2
+          ],
+          "C": 1
+        }
+      ],
+      "RBF-SVM": [
+        {
+          "setting": [
+            "RBF",
+            "swara12",
+            2
+          ],
+          "C": 1,
+          "inner": 0.875
+        },
+        {
+          "setting": [
+            "RBF",
+            "swara12",
+            2
+          ],
+          "C": 1,
+          "inner": 0.875
+        }
+      ],
+      "ET": [
+        {
+          "setting": [
+            "ET",
+            "swara24",
+            "sqrt"
+          ],
+          "inner": 0.75
+        },
+        {
+          "setting": [
+            "ET",
+            "swara24",
+            0.3
+          ],
+          "inner": 0.7916666666666666
+        }
+      ],
+      "HGB": [
+        {
+          "setting": [
+            "HGB",
+            "swara24",
+            0.05
+          ],
+          "inner": 0.5833333333333334
+        },
+        {
+          "setting": [
+            "HGB",
+            "swara12",
+            0.05
+          ],
+          "inner": 0.7083333333333334
+        }
+      ],
+      "KNN": [
+        {
+          "setting": [
+            "KNN",
+            "swara12",
+            1
+          ],
+          "inner": 0.4583333333333333
+        },
+        {
+          "setting": [
+            "KNN",
+            "swara24",
+            1
+          ],
+          "inner": 0.5
+        }
+      ],
+      "LR": [
+        {
+          "setting": [
+            "LR",
+            "swara12",
+            1
+          ],
+          "inner": 0.625
+        },
+        {
+          "setting": [
+            "LR",
+            "swara12",
+            1
+          ],
+          "inner": 0.75
+        }
+      ],
+      "NC": [
+        {
+          "setting": [
+            "NC",
+            "swara12"
+          ],
+          "inner": 0.8333333333333334
+        },
+        {
+          "setting": [
+            "NC",
+            "swara12"
+          ],
+          "inner": 0.8333333333333334
+        }
+      ],
+      "POLY": [
+        {
+          "setting": [
+            "POLY",
+            "swara12",
+            2,
+            10
+          ],
+          "inner": 0.5
+        },
+        {
+          "setting": [
+            "POLY",
+            "swara12",
+            3,
+            1
+          ],
+          "inner": 0.5
+        }
+      ],
+      "RF": [
+        {
+          "setting": [
+            "RF",
+            "swara12",
+            "sqrt"
+          ],
+          "inner": 0.6666666666666666
+        },
+        {
+          "setting": [
+            "RF",
+            "swara12",
+            "sqrt"
+          ],
+          "inner": 0.8333333333333334
+        }
+      ]
+    },
+    "few_shot": {
+      "1": {
+        "QK (6q, 1 layer, CX, b=0.3)": {
+          "mean": 0.5922,
+          "std": 0.0889
+        },
+        "PQK (6q, g=1)": {
+          "mean": 0.2033,
+          "std": 0.0586
+        },
+        "RBF-SVM (median width)": {
+          "mean": 0.6322,
+          "std": 0.0858
+        },
+        "Random forest": {
+          "mean": 0.4389,
+          "std": 0.0726
+        },
+        "Logistic regression": {
+          "mean": 0.4556,
+          "std": 0.0883
+        },
+        "k-NN (k=1)": {
+          "mean": 0.2878,
+          "std": 0.0664
+        },
+        "Cosine nearest-centroid": {
+          "mean": 0.6678,
+          "std": 0.0976
+        }
+      },
+      "2": {
+        "QK (6q, 1 layer, CX, b=0.3)": {
+          "mean": 0.6875,
+          "std": 0.0661
+        },
+        "PQK (6q, g=1)": {
+          "mean": 0.2306,
+          "std": 0.0556
+        },
+        "RBF-SVM (median width)": {
+          "mean": 0.7111,
+          "std": 0.0663
+        },
+        "Random forest": {
+          "mean": 0.6125,
+          "std": 0.101
+        },
+        "Logistic regression": {
+          "mean": 0.5153,
+          "std": 0.091
+        },
+        "k-NN (k=1)": {
+          "mean": 0.3194,
+          "std": 0.0692
+        },
+        "Cosine nearest-centroid": {
+          "mean": 0.7514,
+          "std": 0.0685
+        }
+      },
+      "3": {
+        "QK (6q, 1 layer, CX, b=0.3)": {
+          "mean": 0.7685,
+          "std": 0.1005
+        },
+        "PQK (6q, g=1)": {
+          "mean": 0.2407,
+          "std": 0.0614
+        },
+        "RBF-SVM (median width)": {
+          "mean": 0.7852,
+          "std": 0.0755
+        },
+        "Random forest": {
+          "mean": 0.7611,
+          "std": 0.0931
+        },
+        "Logistic regression": {
+          "mean": 0.5981,
+          "std": 0.097
+        },
+        "k-NN (k=1)": {
+          "mean": 0.3556,
+          "std": 0.078
+        },
+        "Cosine nearest-centroid": {
+          "mean": 0.8185,
+          "std": 0.0656
+        }
+      },
+      "4": {
+        "QK (6q, 1 layer, CX, b=0.3)": {
+          "mean": 0.7861,
+          "std": 0.1025
+        },
+        "PQK (6q, g=1)": {
+          "mean": 0.25,
+          "std": 0.0776
+        },
+        "RBF-SVM (median width)": {
+          "mean": 0.7944,
+          "std": 0.1003
+        },
+        "Random forest": {
+          "mean": 0.8389,
+          "std": 0.103
+        },
+        "Logistic regression": {
+          "mean": 0.6444,
+          "std": 0.1177
+        },
+        "k-NN (k=1)": {
+          "mean": 0.3833,
+          "std": 0.0928
+        },
+        "Cosine nearest-centroid": {
+          "mean": 0.8417,
+          "std": 0.0922
+        }
+      }
+    }
+  },
+  "B": {
+    "label": "12 ragas \u00b7 15 s \u00b7 auto sruti \u00b7 5 dB noise",
+    "n_clips": 84,
+    "families": {
+      "QK": {
+        "acc_mean": 0.8452,
+        "acc_std": 0.0445,
+        "kind": "quantum"
+      },
+      "PQK": {
+        "acc_mean": 0.8968,
+        "acc_std": 0.0202,
+        "kind": "quantum"
+      },
+      "QKA": {
+        "acc_mean": 0.8532,
+        "acc_std": 0.0594,
+        "kind": "quantum"
+      },
+      "HYB": {
+        "acc_mean": 0.9127,
+        "acc_std": 0.0245,
+        "kind": "hybrid"
+      },
+      "RBF-SVM": {
+        "acc_mean": 0.877,
+        "acc_std": 0.0381,
+        "kind": "classical"
+      },
+      "ET": {
+        "acc_mean": 0.8452,
+        "acc_std": 0.0238,
+        "kind": "classical"
+      },
+      "HGB": {
+        "acc_mean": 0.6825,
+        "acc_std": 0.0959,
+        "kind": "classical"
+      },
+      "KNN": {
+        "acc_mean": 0.6389,
+        "acc_std": 0.0393,
+        "kind": "classical"
+      },
+      "LR": {
+        "acc_mean": 0.7579,
+        "acc_std": 0.0602,
+        "kind": "classical"
+      },
+      "NC": {
+        "acc_mean": 0.877,
+        "acc_std": 0.061,
+        "kind": "classical"
+      },
+      "POLY": {
+        "acc_mean": 0.631,
+        "acc_std": 0.079,
+        "kind": "classical"
+      },
+      "RF": {
+        "acc_mean": 0.869,
+        "acc_std": 0.0168,
+        "kind": "classical"
+      }
+    },
+    "headline": {
+      "auto_quantum_acc": 0.8571,
+      "auto_classical_acc": 0.869,
+      "quantum_chosen_families": [
+        "PQK",
+        "QKA",
+        "PQK",
+        "QKA",
+        "PQK",
+        "PQK",
+        "QK",
+        "PQK",
+        "PQK"
+      ],
+      "classical_chosen_families": [
+        "NC",
+        "RF",
+        "NC",
+        "RBF-SVM",
+        "RBF-SVM",
+        "RBF-SVM",
+        "NC",
+        "RBF-SVM",
+        "RBF-SVM"
+      ],
+      "quantum_only_correct": 13,
+      "classical_only_correct": 16,
+      "mcnemar_p": 0.7111,
+      "wilcoxon_p": 0.8125
+    },
+    "choices_sample": {
+      "QK": [
+        {
+          "setting": [
+            "QK",
+            "swara24",
+            1,
+            "cx",
+            0.3
+          ],
+          "C": 3,
+          "inner": 0.8567251461988304
+        },
+        {
+          "setting": [
+            "QK",
+            "swara24",
+            1,
+            "zz",
+            0.5
+          ],
+          "C": 3,
+          "inner": 0.912280701754386
+        }
+      ],
+      "PQK": [
+        {
+          "setting": [
+            "PQK",
+            "swara24",
+            1,
+            "zz",
+            0.8,
+            2
+          ],
+          "C": 1,
+          "inner": 0.8937621832358674
+        },
+        {
+          "setting": [
+            "PQK",
+            "swara24",
+            1,
+            "zz",
+            0.8,
+            0.25
+          ],
+          "C": 10,
+          "inner": 0.912280701754386
+        }
+      ],
+      "QKA": [
+        {
+          "ent": "zz",
+          "bw": 0.3,
+          "C": 1,
+          "weights": [
+            0.6,
+            2.93,
+            1.13,
+            3.8,
+            0.93,
+            3.76,
+            1.82,
+            2.24,
+            2.3,
+            3.78,
+            2.58,
+            3.61
+          ],
+          "inner": 0.8927875243664717
+        },
+        {
+          "ent": "cx",
+          "bw": 0.3,
+          "C": 1,
+          "weights": [
+            0.09,
+            4.89,
+            0.37,
+            4.46,
+            0.46,
+            3.37,
+            4.3,
+            1.4,
+            0.3,
+            4.5,
+            5.09,
+            1.93
+          ],
+          "inner": 0.9278752436647174
+        }
+      ],
+      "HYB": [
+        {
+          "alpha_quantum": 0.75,
+          "q": [
+            "PQK",
+            "swara24",
+            1,
+            "zz",
+            0.8,
+            2
+          ],
+          "rbf": [
+            "RBF",
+            "swara24",
+            2
+          ],
+          "C": 1
+        },
+        {
+          "alpha_quantum": 0.5,
+          "q": [
+            "QK",
+            "swara24",
+            1,
+            "zz",
+            0.5
+          ],
+          "rbf": [
+            "RBF",
+            "swara12",
+            4
+          ],
+          "C": 1
+        }
+      ],
+      "RBF-SVM": [
+        {
+          "setting": [
+            "RBF",
+            "swara24",
+            2
+          ],
+          "C": 1,
+          "inner": 0.8567251461988304
+        },
+        {
+          "setting": [
+            "RBF",
+            "swara12",
+            4
+          ],
+          "C": 1,
+          "inner": 0.8752436647173489
+        }
+      ],
+      "ET": [
+        {
+          "setting": [
+            "ET",
+            "swara24",
+            0.3
+          ],
+          "inner": 0.8226120857699805
+        },
+        {
+          "setting": [
+            "ET",
+            "swara12",
+            "sqrt"
+          ],
+          "inner": 0.8752436647173489
+        }
+      ],
+      "HGB": [
+        {
+          "setting": [
+            "HGB",
+            "swara12",
+            0.05
+          ],
+          "inner": 0.4473684210526316
+        },
+        {
+          "setting": [
+            "HGB",
+            "swara12",
+            0.1
+          ],
+          "inner": 0.5555555555555555
+        }
+      ],
+      "KNN": [
+        {
+          "setting": [
+            "KNN",
+            "swara12",
+            1
+          ],
+          "inner": 0.5526315789473685
+        },
+        {
+          "setting": [
+            "KNN",
+            "swara24",
+            1
+          ],
+          "inner": 0.557504873294347
+        }
+      ],
+      "LR": [
+        {
+          "setting": [
+            "LR",
+            "swara12",
+            10
+          ],
+          "inner": 0.5896686159844055
+        },
+        {
+          "setting": [
+            "LR",
+            "swara12",
+            1
+          ],
+          "inner": 0.7690058479532165
+        }
+      ],
+      "NC": [
+        {
+          "setting": [
+            "NC",
+            "swara24"
+          ],
+          "inner": 0.8752436647173489
+        },
+        {
+          "setting": [
+            "NC",
+            "swara12"
+          ],
+          "inner": 0.8752436647173489
+        }
+      ],
+      "POLY": [
+        {
+          "setting": [
+            "POLY",
+            "swara12",
+            3,
+            10
+          ],
+          "inner": 0.5175438596491228
+        },
+        {
+          "setting": [
+            "POLY",
+            "swara12",
+            2,
+            10
+          ],
+          "inner": 0.5906432748538011
+        }
+      ],
+      "RF": [
+        {
+          "setting": [
+            "RF",
+            "swara24",
+            "sqrt"
+          ],
+          "inner": 0.7504873294346979
+        },
+        {
+          "setting": [
+            "RF",
+            "swara12",
+            "sqrt"
+          ],
+          "inner": 0.8937621832358674
+        }
+      ]
+    },
+    "few_shot": {
+      "1": {
+        "QK (6q, 1 layer, CX, b=0.3)": {
+          "mean": 0.7305,
+          "std": 0.0624
+        },
+        "PQK (6q, g=1)": {
+          "mean": 0.3757,
+          "std": 0.0421
+        },
+        "RBF-SVM (median width)": {
+          "mean": 0.7443,
+          "std": 0.0575
+        },
+        "Random forest": {
+          "mean": 0.6086,
+          "std": 0.0494
+        },
+        "Logistic regression": {
+          "mean": 0.5205,
+          "std": 0.0547
+        },
+        "k-NN (k=1)": {
+          "mean": 0.4719,
+          "std": 0.0539
+        },
+        "Cosine nearest-centroid": {
+          "mean": 0.79,
+          "std": 0.0485
+        }
+      },
+      "2": {
+        "QK (6q, 1 layer, CX, b=0.3)": {
+          "mean": 0.8071,
+          "std": 0.037
+        },
+        "PQK (6q, g=1)": {
+          "mean": 0.4226,
+          "std": 0.0534
+        },
+        "RBF-SVM (median width)": {
+          "mean": 0.8185,
+          "std": 0.0345
+        },
+        "Random forest": {
+          "mean": 0.7667,
+          "std": 0.0481
+        },
+        "Logistic regression": {
+          "mean": 0.6589,
+          "std": 0.0575
+        },
+        "k-NN (k=1)": {
+          "mean": 0.5411,
+          "std": 0.0534
+        },
+        "Cosine nearest-centroid": {
+          "mean": 0.856,
+          "std": 0.0335
+        }
+      },
+      "3": {
+        "QK (6q, 1 layer, CX, b=0.3)": {
+          "mean": 0.8286,
+          "std": 0.0414
+        },
+        "PQK (6q, g=1)": {
+          "mean": 0.4437,
+          "std": 0.0516
+        },
+        "RBF-SVM (median width)": {
+          "mean": 0.8508,
+          "std": 0.0358
+        },
+        "Random forest": {
+          "mean": 0.8476,
+          "std": 0.0467
+        },
+        "Logistic regression": {
+          "mean": 0.7222,
+          "std": 0.0537
+        },
+        "k-NN (k=1)": {
+          "mean": 0.577,
+          "std": 0.0626
+        },
+        "Cosine nearest-centroid": {
+          "mean": 0.8786,
+          "std": 0.0371
+        }
+      },
+      "4": {
+        "QK (6q, 1 layer, CX, b=0.3)": {
+          "mean": 0.8071,
+          "std": 0.0609
+        },
+        "PQK (6q, g=1)": {
+          "mean": 0.4774,
+          "std": 0.0594
+        },
+        "RBF-SVM (median width)": {
+          "mean": 0.8536,
+          "std": 0.0446
+        },
+        "Random forest": {
+          "mean": 0.8869,
+          "std": 0.0497
+        },
+        "Logistic regression": {
+          "mean": 0.7452,
+          "std": 0.065
+        },
+        "k-NN (k=1)": {
+          "mean": 0.6226,
+          "std": 0.0808
+        },
+        "Cosine nearest-centroid": {
+          "mean": 0.8762,
+          "std": 0.041
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1294 @@
+{
+  "feature_sets": {
+    "swara12": [
+      "tonal.swara12 only"
+    ],
+    "tonal": [
+      "tonal"
+    ],
+    "tonal+temporal": [
+      "tonal",
+      "temporal"
+    ],
+    "tonal+temporal+vocal": [
+      "tonal",
+      "temporal",
+      "vocal"
+    ],
+    "all groups": [
+      "tonal",
+      "temporal",
+      "vocal",
+      "core",
+      "spatial"
+    ]
+  },
+  "conditions": {
+    "B": {
+      "label": "12 ragas \u00b7 15 s \u00b7 auto sruti \u00b7 5 dB noise",
+      "n_clips": 72,
+      "feature_s": 25.1,
+      "dims": {
+        "swara12": 12,
+        "tonal": 43,
+        "tonal+temporal": 64,
+        "tonal+temporal+vocal": 70,
+        "all groups": 93
+      },
+      "results": {
+        "swara12": {
+          "classical": {
+            "Logistic regression": {
+              "accuracy": {
+                "mean": 0.7593,
+                "std": 0.0582
+              },
+              "balanced_accuracy": {
+                "mean": 0.7593,
+                "std": 0.0582
+              },
+              "macro_f1": {
+                "mean": 0.7291,
+                "std": 0.0542
+              },
+              "mcc": {
+                "mean": 0.7471,
+                "std": 0.0635
+              },
+              "kappa": {
+                "mean": 0.7374,
+                "std": 0.0635
+              },
+              "top2_accuracy": {
+                "mean": 0.8843,
+                "std": 0.0582
+              },
+              "most_chosen": "{\"C\": 1}"
+            },
+            "RBF SVM": {
+              "accuracy": {
+                "mean": 0.7176,
+                "std": 0.0805
+              },
+              "balanced_accuracy": {
+                "mean": 0.7176,
+                "std": 0.0805
+              },
+              "macro_f1": {
+                "mean": 0.68,
+                "std": 0.0795
+              },
+              "mcc": {
+                "mean": 0.7034,
+                "std": 0.0884
+              },
+              "kappa": {
+                "mean": 0.6919,
+                "std": 0.0878
+              },
+              "top2_accuracy": {
+                "mean": 0.8287,
+                "std": 0.0931
+              },
+              "most_chosen": "{\"C\": 100, \"gamma\": 0.003}"
+            },
+            "Random forest": {
+              "accuracy": {
+                "mean": 0.8889,
+                "std": 0.0278
+              },
+              "balanced_accuracy": {
+                "mean": 0.8889,
+                "std": 0.0278
+              },
+              "macro_f1": {
+                "mean": 0.8818,
+                "std": 0.0325
+              },
+              "mcc": {
+                "mean": 0.8828,
+                "std": 0.0283
+              },
+              "kappa": {
+                "mean": 0.8788,
+                "std": 0.0303
+              },
+              "top2_accuracy": {
+                "mean": 0.9444,
+                "std": 0.0278
+              },
+              "most_chosen": "{\"max_features\": \"sqrt\"}"
+            }
+          },
+          "quantum": {
+            "exact": {
+              "accuracy": {
+                "mean": 0.8472,
+                "std": 0.0708
+              },
+              "balanced_accuracy": {
+                "mean": 0.8472,
+                "std": 0.0708
+              },
+              "macro_f1": {
+                "mean": 0.8312,
+                "std": 0.0802
+              },
+              "mcc": {
+                "mean": 0.8375,
+                "std": 0.0763
+              },
+              "kappa": {
+                "mean": 0.8333,
+                "std": 0.0773
+              },
+              "top2_accuracy": {
+                "mean": 0.9352,
+                "std": 0.0346
+              }
+            },
+            "shots_1024": {
+              "accuracy": {
+                "mean": 0.8611,
+                "std": 0.0556
+              },
+              "balanced_accuracy": {
+                "mean": 0.8611,
+                "std": 0.0556
+              },
+              "macro_f1": {
+                "mean": 0.8491,
+                "std": 0.0589
+              },
+              "mcc": {
+                "mean": 0.8524,
+                "std": 0.0598
+              },
+              "kappa": {
+                "mean": 0.8485,
+                "std": 0.0606
+              },
+              "top2_accuracy": {
+                "mean": 0.9444,
+                "std": 0.0278
+              }
+            },
+            "most_chosen": {
+              "C": 10,
+              "bandwidth": 0.2,
+              "entangler": "cx",
+              "layers": 1,
+              "pca_components": "none (12 swaras)",
+              "qubits": 6
+            },
+            "most_chosen_count": 3
+          },
+          "seconds": 201.6
+        },
+        "tonal": {
+          "classical": {
+            "Logistic regression": {
+              "accuracy": {
+                "mean": 0.6898,
+                "std": 0.0964
+              },
+              "balanced_accuracy": {
+                "mean": 0.6898,
+                "std": 0.0964
+              },
+              "macro_f1": {
+                "mean": 0.6514,
+                "std": 0.1075
+              },
+              "mcc": {
+                "mean": 0.6714,
+                "std": 0.1018
+              },
+              "kappa": {
+                "mean": 0.6616,
+                "std": 0.1052
+              },
+              "top2_accuracy": {
+                "mean": 0.8009,
+                "std": 0.0755
+              },
+              "most_chosen": "{\"C\": 0.1}"
+            },
+            "RBF SVM": {
+              "accuracy": {
+                "mean": 0.6759,
+                "std": 0.0978
+              },
+              "balanced_accuracy": {
+                "mean": 0.6759,
+                "std": 0.0978
+              },
+              "macro_f1": {
+                "mean": 0.6366,
+                "std": 0.1077
+              },
+              "mcc": {
+                "mean": 0.658,
+                "std": 0.1043
+              },
+              "kappa": {
+                "mean": 0.6465,
+                "std": 0.1067
+              },
+              "top2_accuracy": {
+                "mean": 0.8102,
+                "std": 0.0593
+              },
+              "most_chosen": "{\"C\": 10, \"gamma\": 0.003}"
+            },
+            "Random forest": {
+              "accuracy": {
+                "mean": 0.8704,
+                "std": 0.0458
+              },
+              "balanced_accuracy": {
+                "mean": 0.8704,
+                "std": 0.0458
+              },
+              "macro_f1": {
+                "mean": 0.8531,
+                "std": 0.0561
+              },
+              "mcc": {
+                "mean": 0.8637,
+                "std": 0.0478
+              },
+              "kappa": {
+                "mean": 0.8586,
+                "std": 0.05
+              },
+              "top2_accuracy": {
+                "mean": 0.9398,
+                "std": 0.0285
+              },
+              "most_chosen": "{\"max_features\": \"sqrt\"}"
+            }
+          },
+          "seconds": 37.5
+        },
+        "tonal+temporal": {
+          "classical": {
+            "Logistic regression": {
+              "accuracy": {
+                "mean": 0.6435,
+                "std": 0.1113
+              },
+              "balanced_accuracy": {
+                "mean": 0.6435,
+                "std": 0.1113
+              },
+              "macro_f1": {
+                "mean": 0.6117,
+                "std": 0.1111
+              },
+              "mcc": {
+                "mean": 0.62,
+                "std": 0.1214
+              },
+              "kappa": {
+                "mean": 0.6111,
+                "std": 0.1214
+              },
+              "top2_accuracy": {
+                "mean": 0.787,
+                "std": 0.082
+              },
+              "most_chosen": "{\"C\": 1}"
+            },
+            "RBF SVM": {
+              "accuracy": {
+                "mean": 0.5926,
+                "std": 0.1191
+              },
+              "balanced_accuracy": {
+                "mean": 0.5926,
+                "std": 0.1191
+              },
+              "macro_f1": {
+                "mean": 0.5626,
+                "std": 0.1243
+              },
+              "mcc": {
+                "mean": 0.5654,
+                "std": 0.1294
+              },
+              "kappa": {
+                "mean": 0.5556,
+                "std": 0.1299
+              },
+              "top2_accuracy": {
+                "mean": 0.7685,
+                "std": 0.106
+              },
+              "most_chosen": "{\"C\": 1, \"gamma\": 0.003}"
+            },
+            "Random forest": {
+              "accuracy": {
+                "mean": 0.875,
+                "std": 0.0439
+              },
+              "balanced_accuracy": {
+                "mean": 0.875,
+                "std": 0.0439
+              },
+              "macro_f1": {
+                "mean": 0.8642,
+                "std": 0.0526
+              },
+              "mcc": {
+                "mean": 0.8683,
+                "std": 0.046
+              },
+              "kappa": {
+                "mean": 0.8636,
+                "std": 0.0479
+              },
+              "top2_accuracy": {
+                "mean": 0.9444,
+                "std": 0.0278
+              },
+              "most_chosen": "{\"max_features\": \"sqrt\"}"
+            }
+          },
+          "quantum": {
+            "exact": {
+              "accuracy": {
+                "mean": 0.5139,
+                "std": 0.1058
+              },
+              "balanced_accuracy": {
+                "mean": 0.5139,
+                "std": 0.1058
+              },
+              "macro_f1": {
+                "mean": 0.4921,
+                "std": 0.1041
+              },
+              "mcc": {
+                "mean": 0.4781,
+                "std": 0.1142
+              },
+              "kappa": {
+                "mean": 0.4697,
+                "std": 0.1154
+              },
+              "top2_accuracy": {
+                "mean": 0.7083,
+                "std": 0.0921
+              }
+            },
+            "shots_1024": {
+              "accuracy": {
+                "mean": 0.4954,
+                "std": 0.1153
+              },
+              "balanced_accuracy": {
+                "mean": 0.4954,
+                "std": 0.1153
+              },
+              "macro_f1": {
+                "mean": 0.4763,
+                "std": 0.1021
+              },
+              "mcc": {
+                "mean": 0.4579,
+                "std": 0.126
+              },
+              "kappa": {
+                "mean": 0.4495,
+                "std": 0.1258
+              },
+              "top2_accuracy": {
+                "mean": 0.7037,
+                "std": 0.1048
+              }
+            },
+            "most_chosen": {
+              "C": 30,
+              "bandwidth": 0.3,
+              "entangler": "cx",
+              "layers": 1,
+              "pca_components": 12,
+              "qubits": 6
+            },
+            "most_chosen_count": 3
+          },
+          "seconds": 262.8
+        },
+        "tonal+temporal+vocal": {
+          "classical": {
+            "Logistic regression": {
+              "accuracy": {
+                "mean": 0.6574,
+                "std": 0.13
+              },
+              "balanced_accuracy": {
+                "mean": 0.6574,
+                "std": 0.13
+              },
+              "macro_f1": {
+                "mean": 0.6388,
+                "std": 0.136
+              },
+              "mcc": {
+                "mean": 0.6332,
+                "std": 0.1407
+              },
+              "kappa": {
+                "mean": 0.6263,
+                "std": 0.1418
+              },
+              "top2_accuracy": {
+                "mean": 0.8148,
+                "std": 0.0788
+              },
+              "most_chosen": "{\"C\": 1}"
+            },
+            "RBF SVM": {
+              "accuracy": {
+                "mean": 0.5972,
+                "std": 0.1288
+              },
+              "balanced_accuracy": {
+                "mean": 0.5972,
+                "std": 0.1288
+              },
+              "macro_f1": {
+                "mean": 0.563,
+                "std": 0.1384
+              },
+              "mcc": {
+                "mean": 0.5705,
+                "std": 0.1391
+              },
+              "kappa": {
+                "mean": 0.5606,
+                "std": 0.1405
+              },
+              "top2_accuracy": {
+                "mean": 0.7917,
+                "std": 0.0856
+              },
+              "most_chosen": "{\"C\": 100, \"gamma\": 0.003}"
+            },
+            "Random forest": {
+              "accuracy": {
+                "mean": 0.875,
+                "std": 0.034
+              },
+              "balanced_accuracy": {
+                "mean": 0.875,
+                "std": 0.034
+              },
+              "macro_f1": {
+                "mean": 0.8596,
+                "std": 0.0419
+              },
+              "mcc": {
+                "mean": 0.8685,
+                "std": 0.0356
+              },
+              "kappa": {
+                "mean": 0.8636,
+                "std": 0.0371
+              },
+              "top2_accuracy": {
+                "mean": 0.9444,
+                "std": 0.034
+              },
+              "most_chosen": "{\"max_features\": \"sqrt\"}"
+            }
+          },
+          "seconds": 28.8
+        },
+        "all groups": {
+          "classical": {
+            "Logistic regression": {
+              "accuracy": {
+                "mean": 0.5972,
+                "std": 0.1039
+              },
+              "balanced_accuracy": {
+                "mean": 0.5972,
+                "std": 0.1039
+              },
+              "macro_f1": {
+                "mean": 0.5664,
+                "std": 0.1085
+              },
+              "mcc": {
+                "mean": 0.5688,
+                "std": 0.1142
+              },
+              "kappa": {
+                "mean": 0.5606,
+                "std": 0.1134
+              },
+              "top2_accuracy": {
+                "mean": 0.7963,
+                "std": 0.0664
+              },
+              "most_chosen": "{\"C\": 10}"
+            },
+            "RBF SVM": {
+              "accuracy": {
+                "mean": 0.5324,
+                "std": 0.1372
+              },
+              "balanced_accuracy": {
+                "mean": 0.5324,
+                "std": 0.1372
+              },
+              "macro_f1": {
+                "mean": 0.508,
+                "std": 0.1571
+              },
+              "mcc": {
+                "mean": 0.4987,
+                "std": 0.1492
+              },
+              "kappa": {
+                "mean": 0.4899,
+                "std": 0.1497
+              },
+              "top2_accuracy": {
+                "mean": 0.7361,
+                "std": 0.1179
+              },
+              "most_chosen": "{\"C\": 10, \"gamma\": 0.003}"
+            },
+            "Random forest": {
+              "accuracy": {
+                "mean": 0.8611,
+                "std": 0.0393
+              },
+              "balanced_accuracy": {
+                "mean": 0.8611,
+                "std": 0.0393
+              },
+              "macro_f1": {
+                "mean": 0.85,
+                "std": 0.0475
+              },
+              "mcc": {
+                "mean": 0.8539,
+                "std": 0.0422
+              },
+              "kappa": {
+                "mean": 0.8485,
+                "std": 0.0429
+              },
+              "top2_accuracy": {
+                "mean": 0.9444,
+                "std": 0.0278
+              },
+              "most_chosen": "{\"max_features\": \"sqrt\"}"
+            }
+          },
+          "quantum": {
+            "exact": {
+              "accuracy": {
+                "mean": 0.3287,
+                "std": 0.1309
+              },
+              "balanced_accuracy": {
+                "mean": 0.3287,
+                "std": 0.1309
+              },
+              "macro_f1": {
+                "mean": 0.3193,
+                "std": 0.1454
+              },
+              "mcc": {
+                "mean": 0.2741,
+                "std": 0.1453
+              },
+              "kappa": {
+                "mean": 0.2677,
+                "std": 0.1428
+              },
+              "top2_accuracy": {
+                "mean": 0.5417,
+                "std": 0.081
+              }
+            },
+            "shots_1024": {
+              "accuracy": {
+                "mean": 0.3611,
+                "std": 0.1375
+              },
+              "balanced_accuracy": {
+                "mean": 0.3611,
+                "std": 0.1375
+              },
+              "macro_f1": {
+                "mean": 0.3437,
+                "std": 0.1391
+              },
+              "mcc": {
+                "mean": 0.3104,
+                "std": 0.1519
+              },
+              "kappa": {
+                "mean": 0.303,
+                "std": 0.15
+              },
+              "top2_accuracy": {
+                "mean": 0.5278,
+                "std": 0.1058
+              }
+            },
+            "most_chosen": {
+              "C": 10,
+              "bandwidth": 0.2,
+              "entangler": "cx",
+              "layers": 2,
+              "pca_components": 6,
+              "qubits": 6
+            },
+            "most_chosen_count": 1
+          },
+          "seconds": 110.9
+        }
+      }
+    },
+    "C": {
+      "label": "6 close ragas \u00b7 15 s \u00b7 auto sruti \u00b7 5 dB noise",
+      "n_clips": 36,
+      "feature_s": 5.4,
+      "dims": {
+        "swara12": 12,
+        "tonal": 43,
+        "tonal+temporal": 64,
+        "tonal+temporal+vocal": 70,
+        "all groups": 93
+      },
+      "results": {
+        "swara12": {
+          "classical": {
+            "Logistic regression": {
+              "accuracy": {
+                "mean": 0.7222,
+                "std": 0.1179
+              },
+              "balanced_accuracy": {
+                "mean": 0.7222,
+                "std": 0.1179
+              },
+              "macro_f1": {
+                "mean": 0.6988,
+                "std": 0.1225
+              },
+              "mcc": {
+                "mean": 0.6854,
+                "std": 0.1385
+              },
+              "kappa": {
+                "mean": 0.6667,
+                "std": 0.1414
+              },
+              "top2_accuracy": {
+                "mean": 0.8519,
+                "std": 0.0944
+              },
+              "most_chosen": "{\"C\": 1}"
+            },
+            "RBF SVM": {
+              "accuracy": {
+                "mean": 0.6481,
+                "std": 0.0944
+              },
+              "balanced_accuracy": {
+                "mean": 0.6481,
+                "std": 0.0944
+              },
+              "macro_f1": {
+                "mean": 0.6102,
+                "std": 0.1048
+              },
+              "mcc": {
+                "mean": 0.6062,
+                "std": 0.1097
+              },
+              "kappa": {
+                "mean": 0.5778,
+                "std": 0.1133
+              },
+              "top2_accuracy": {
+                "mean": 0.8148,
+                "std": 0.0764
+              },
+              "most_chosen": "{\"C\": 100, \"gamma\": 0.003}"
+            },
+            "Random forest": {
+              "accuracy": {
+                "mean": 0.8519,
+                "std": 0.0524
+              },
+              "balanced_accuracy": {
+                "mean": 0.8519,
+                "std": 0.0524
+              },
+              "macro_f1": {
+                "mean": 0.8395,
+                "std": 0.067
+              },
+              "mcc": {
+                "mean": 0.8305,
+                "std": 0.0608
+              },
+              "kappa": {
+                "mean": 0.8222,
+                "std": 0.0629
+              },
+              "top2_accuracy": {
+                "mean": 0.9074,
+                "std": 0.0472
+              },
+              "most_chosen": "{\"max_features\": \"sqrt\"}"
+            }
+          },
+          "quantum": {
+            "exact": {
+              "accuracy": {
+                "mean": 0.787,
+                "std": 0.0971
+              },
+              "balanced_accuracy": {
+                "mean": 0.787,
+                "std": 0.0971
+              },
+              "macro_f1": {
+                "mean": 0.7673,
+                "std": 0.1084
+              },
+              "mcc": {
+                "mean": 0.7637,
+                "std": 0.1059
+              },
+              "kappa": {
+                "mean": 0.7444,
+                "std": 0.1165
+              },
+              "top2_accuracy": {
+                "mean": 0.9259,
+                "std": 0.0472
+              }
+            },
+            "shots_1024": {
+              "accuracy": {
+                "mean": 0.7685,
+                "std": 0.0944
+              },
+              "balanced_accuracy": {
+                "mean": 0.7685,
+                "std": 0.0944
+              },
+              "macro_f1": {
+                "mean": 0.7494,
+                "std": 0.1092
+              },
+              "mcc": {
+                "mean": 0.7427,
+                "std": 0.1051
+              },
+              "kappa": {
+                "mean": 0.7222,
+                "std": 0.1133
+              },
+              "top2_accuracy": {
+                "mean": 0.9259,
+                "std": 0.0472
+              }
+            },
+            "most_chosen": {
+              "C": 10,
+              "bandwidth": 0.2,
+              "entangler": "cx",
+              "layers": 1,
+              "pca_components": "none (12 swaras)",
+              "qubits": 6
+            },
+            "most_chosen_count": 2
+          },
+          "seconds": 46.3
+        },
+        "tonal": {
+          "classical": {
+            "Logistic regression": {
+              "accuracy": {
+                "mean": 0.6204,
+                "std": 0.1476
+              },
+              "balanced_accuracy": {
+                "mean": 0.6204,
+                "std": 0.1476
+              },
+              "macro_f1": {
+                "mean": 0.5933,
+                "std": 0.1622
+              },
+              "mcc": {
+                "mean": 0.5594,
+                "std": 0.1754
+              },
+              "kappa": {
+                "mean": 0.5444,
+                "std": 0.1771
+              },
+              "top2_accuracy": {
+                "mean": 0.7593,
+                "std": 0.1493
+              },
+              "most_chosen": "{\"C\": 0.1}"
+            },
+            "RBF SVM": {
+              "accuracy": {
+                "mean": 0.5185,
+                "std": 0.1458
+              },
+              "balanced_accuracy": {
+                "mean": 0.5185,
+                "std": 0.1458
+              },
+              "macro_f1": {
+                "mean": 0.4768,
+                "std": 0.1626
+              },
+              "mcc": {
+                "mean": 0.454,
+                "std": 0.1723
+              },
+              "kappa": {
+                "mean": 0.4222,
+                "std": 0.175
+              },
+              "top2_accuracy": {
+                "mean": 0.75,
+                "std": 0.1361
+              },
+              "most_chosen": "{\"C\": 1, \"gamma\": 0.003}"
+            },
+            "Random forest": {
+              "accuracy": {
+                "mean": 0.8056,
+                "std": 0.0556
+              },
+              "balanced_accuracy": {
+                "mean": 0.8056,
+                "std": 0.0556
+              },
+              "macro_f1": {
+                "mean": 0.766,
+                "std": 0.074
+              },
+              "mcc": {
+                "mean": 0.7812,
+                "std": 0.0655
+              },
+              "kappa": {
+                "mean": 0.7667,
+                "std": 0.0667
+              },
+              "top2_accuracy": {
+                "mean": 0.8889,
+                "std": 0.0556
+              },
+              "most_chosen": "{\"max_features\": 0.3}"
+            }
+          },
+          "seconds": 26.5
+        },
+        "tonal+temporal": {
+          "classical": {
+            "Logistic regression": {
+              "accuracy": {
+                "mean": 0.537,
+                "std": 0.1309
+              },
+              "balanced_accuracy": {
+                "mean": 0.537,
+                "std": 0.1309
+              },
+              "macro_f1": {
+                "mean": 0.5063,
+                "std": 0.1435
+              },
+              "mcc": {
+                "mean": 0.4641,
+                "std": 0.164
+              },
+              "kappa": {
+                "mean": 0.4444,
+                "std": 0.1571
+              },
+              "top2_accuracy": {
+                "mean": 0.8056,
+                "std": 0.1242
+              },
+              "most_chosen": "{\"C\": 1}"
+            },
+            "RBF SVM": {
+              "accuracy": {
+                "mean": 0.4537,
+                "std": 0.1309
+              },
+              "balanced_accuracy": {
+                "mean": 0.4537,
+                "std": 0.1309
+              },
+              "macro_f1": {
+                "mean": 0.4228,
+                "std": 0.128
+              },
+              "mcc": {
+                "mean": 0.3715,
+                "std": 0.1643
+              },
+              "kappa": {
+                "mean": 0.3444,
+                "std": 0.1571
+              },
+              "top2_accuracy": {
+                "mean": 0.713,
+                "std": 0.1119
+              },
+              "most_chosen": "{\"C\": 10, \"gamma\": 0.003}"
+            },
+            "Random forest": {
+              "accuracy": {
+                "mean": 0.8056,
+                "std": 0.0393
+              },
+              "balanced_accuracy": {
+                "mean": 0.8056,
+                "std": 0.0393
+              },
+              "macro_f1": {
+                "mean": 0.7802,
+                "std": 0.0594
+              },
+              "mcc": {
+                "mean": 0.7798,
+                "std": 0.0472
+              },
+              "kappa": {
+                "mean": 0.7667,
+                "std": 0.0471
+              },
+              "top2_accuracy": {
+                "mean": 0.8889,
+                "std": 0.068
+              },
+              "most_chosen": "{\"max_features\": \"sqrt\"}"
+            }
+          },
+          "quantum": {
+            "exact": {
+              "accuracy": {
+                "mean": 0.3889,
+                "std": 0.0962
+              },
+              "balanced_accuracy": {
+                "mean": 0.3889,
+                "std": 0.0962
+              },
+              "macro_f1": {
+                "mean": 0.3577,
+                "std": 0.0934
+              },
+              "mcc": {
+                "mean": 0.2847,
+                "std": 0.1292
+              },
+              "kappa": {
+                "mean": 0.2667,
+                "std": 0.1155
+              },
+              "top2_accuracy": {
+                "mean": 0.6111,
+                "std": 0.0878
+              }
+            },
+            "shots_1024": {
+              "accuracy": {
+                "mean": 0.4444,
+                "std": 0.1303
+              },
+              "balanced_accuracy": {
+                "mean": 0.4444,
+                "std": 0.1303
+              },
+              "macro_f1": {
+                "mean": 0.4102,
+                "std": 0.1486
+              },
+              "mcc": {
+                "mean": 0.354,
+                "std": 0.1662
+              },
+              "kappa": {
+                "mean": 0.3333,
+                "std": 0.1563
+              },
+              "top2_accuracy": {
+                "mean": 0.6667,
+                "std": 0.0878
+              }
+            },
+            "most_chosen": {
+              "C": 1,
+              "bandwidth": 0.5,
+              "entangler": "cx",
+              "layers": 1,
+              "pca_components": 12,
+              "qubits": 6
+            },
+            "most_chosen_count": 1
+          },
+          "seconds": 54.0
+        },
+        "tonal+temporal+vocal": {
+          "classical": {
+            "Logistic regression": {
+              "accuracy": {
+                "mean": 0.5833,
+                "std": 0.147
+              },
+              "balanced_accuracy": {
+                "mean": 0.5833,
+                "std": 0.147
+              },
+              "macro_f1": {
+                "mean": 0.5555,
+                "std": 0.1584
+              },
+              "mcc": {
+                "mean": 0.5189,
+                "std": 0.1805
+              },
+              "kappa": {
+                "mean": 0.5,
+                "std": 0.1764
+              },
+              "top2_accuracy": {
+                "mean": 0.787,
+                "std": 0.1309
+              },
+              "most_chosen": "{\"C\": 1}"
+            },
+            "RBF SVM": {
+              "accuracy": {
+                "mean": 0.5463,
+                "std": 0.0971
+              },
+              "balanced_accuracy": {
+                "mean": 0.5463,
+                "std": 0.0971
+              },
+              "macro_f1": {
+                "mean": 0.4946,
+                "std": 0.1233
+              },
+              "mcc": {
+                "mean": 0.4883,
+                "std": 0.1121
+              },
+              "kappa": {
+                "mean": 0.4556,
+                "std": 0.1165
+              },
+              "top2_accuracy": {
+                "mean": 0.7593,
+                "std": 0.0917
+              },
+              "most_chosen": "{\"C\": 1, \"gamma\": 0.003}"
+            },
+            "Random forest": {
+              "accuracy": {
+                "mean": 0.787,
+                "std": 0.0797
+              },
+              "balanced_accuracy": {
+                "mean": 0.787,
+                "std": 0.0797
+              },
+              "macro_f1": {
+                "mean": 0.7605,
+                "std": 0.0927
+              },
+              "mcc": {
+                "mean": 0.7556,
+                "std": 0.0956
+              },
+              "kappa": {
+                "mean": 0.7444,
+                "std": 0.0956
+              },
+              "top2_accuracy": {
+                "mean": 0.8519,
+                "std": 0.0524
+              },
+              "most_chosen": "{\"max_features\": \"sqrt\"}"
+            }
+          },
+          "seconds": 26.5
+        },
+        "all groups": {
+          "classical": {
+            "Logistic regression": {
+              "accuracy": {
+                "mean": 0.5463,
+                "std": 0.1929
+              },
+              "balanced_accuracy": {
+                "mean": 0.5463,
+                "std": 0.1929
+              },
+              "macro_f1": {
+                "mean": 0.5136,
+                "std": 0.1959
+              },
+              "mcc": {
+                "mean": 0.4703,
+                "std": 0.2382
+              },
+              "kappa": {
+                "mean": 0.4556,
+                "std": 0.2315
+              },
+              "top2_accuracy": {
+                "mean": 0.7222,
+                "std": 0.1242
+              },
+              "most_chosen": "{\"C\": 10}"
+            },
+            "RBF SVM": {
+              "accuracy": {
+                "mean": 0.4352,
+                "std": 0.1995
+              },
+              "balanced_accuracy": {
+                "mean": 0.4352,
+                "std": 0.1995
+              },
+              "macro_f1": {
+                "mean": 0.4038,
+                "std": 0.1819
+              },
+              "mcc": {
+                "mean": 0.3352,
+                "std": 0.2499
+              },
+              "kappa": {
+                "mean": 0.3222,
+                "std": 0.2393
+              },
+              "top2_accuracy": {
+                "mean": 0.6389,
+                "std": 0.1303
+              },
+              "most_chosen": "{\"C\": 1, \"gamma\": 0.003}"
+            },
+            "Random forest": {
+              "accuracy": {
+                "mean": 0.7778,
+                "std": 0.068
+              },
+              "balanced_accuracy": {
+                "mean": 0.7778,
+                "std": 0.068
+              },
+              "macro_f1": {
+                "mean": 0.7352,
+                "std": 0.0838
+              },
+              "mcc": {
+                "mean": 0.7492,
+                "std": 0.0803
+              },
+              "kappa": {
+                "mean": 0.7333,
+                "std": 0.0816
+              },
+              "top2_accuracy": {
+                "mean": 0.8889,
+                "std": 0.0556
+              },
+              "most_chosen": "{\"max_features\": \"sqrt\"}"
+            }
+          },
+          "quantum": {
+            "exact": {
+              "accuracy": {
+                "mean": 0.3889,
+                "std": 0.1361
+              },
+              "balanced_accuracy": {
+                "mean": 0.3889,
+                "std": 0.1361
+              },
+              "macro_f1": {
+                "mean": 0.3579,
+                "std": 0.1472
+              },
+              "mcc": {
+                "mean": 0.2881,
+                "std": 0.1682
+              },
+              "kappa": {
+                "mean": 0.2667,
+                "std": 0.1633
+              },
+              "top2_accuracy": {
+                "mean": 0.5833,
+                "std": 0.1884
+              }
+            },
+            "shots_1024": {
+              "accuracy": {
+                "mean": 0.4167,
+                "std": 0.1757
+              },
+              "balanced_accuracy": {
+                "mean": 0.4167,
+                "std": 0.1757
+              },
+              "macro_f1": {
+                "mean": 0.3929,
+                "std": 0.1946
+              },
+              "mcc": {
+                "mean": 0.3145,
+                "std": 0.2117
+              },
+              "kappa": {
+                "mean": 0.3,
+                "std": 0.2108
+              },
+              "top2_accuracy": {
+                "mean": 0.6019,
+                "std": 0.1609
+              }
+            },
+            "most_chosen": {
+              "C": 10,
+              "bandwidth": 0.3,
+              "entangler": "cx",
+              "layers": 1,
+              "pca_components": 12,
+              "qubits": 6
+            },
+            "most_chosen_count": 2
+          },
+          "seconds": 57.1
+        }
+      }
+    }
+  }
+}
