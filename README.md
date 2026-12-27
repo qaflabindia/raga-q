@@ -1,5 +1,7 @@
 # Raga-Q: a hybrid quantum–classical Carnatic raga classifier
 
+[![Licence: CC BY-NC 4.0](https://img.shields.io/badge/Licence-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
+
 Upload up to 10 WAV recordings. Each one is cut to a 60-second clip and stored as a blob in PostgreSQL. The app turns each clip into a swara profile, angle-encodes it into qubits, and classifies the raga with a quantum fidelity kernel on whichever quantum service you choose.
 
 ```
@@ -161,3 +163,9 @@ Fair search (`bench/advantage.py`, exploratory; `bench/confirm.py`, pre-register
   k=2 and k=6 significant after Holm correction).
 * 10 clips per raga: PQK ties the best tuned classical model (95.0% vs 95.0%/96.8%, McNemar p >= 0.66).
 * This is a better feature map, not a quantum computational advantage: 12 qubits simulate exactly.
+
+## Licence
+
+Free for individuals. Commercial use is prohibited.
+
+This work is licensed under [Creative Commons Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/) (CC BY-NC 4.0). You may copy, share and adapt it for non-commercial purposes if you give credit. See [LICENSE](LICENSE).
